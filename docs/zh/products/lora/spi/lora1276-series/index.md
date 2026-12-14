@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/lora/spi/lora1276-series/`。
 - 来源：[LoRa1276-868](https://www.nicerf.com/lora-module/sx1276-lora-module-lora1276-1.html)和 [LoRa1276-915](https://www.nicerf.com/lora-module/sx1276-lora-module-lora1276.html) 关联[LoRa127X 规格书 V3.1](https://www.nicerf.com/pdf/lora127x-100mw-lora-wireless-transceiver-module-v3.1.pdf)；[LoRa1276-C1-868](https://www.nicerf.com/lora-module/long-range-lora-module-lora1276-c1.html)和 [LoRa1276-C1-915](https://www.nicerf.com/lora-module/sx1276-lora-module-lora1276-c1.html) 关联[LoRa127X-C1 规格书 V3.2](https://www.nicerf.com/pdf/lora127x-c1-100mw-lora-wireless-transceiver-module-v3.2.pdf)；[LoRa1276F30](https://www.nicerf.com/lora-module/high-power-lora-module-lora1276f30.html)关联[F30 规格书 V3.3](https://www.nicerf.com/pdf/lora1276f30-500mw-wireless-tranceiver-module-v3.3.pdf)。

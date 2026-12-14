@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-uart/lora-uart/lora600pro/`。
 - 来源：[LoRa600Pro 产品页](https://www.nicerf.com/lora-modulation/lora-uart-rf-module-lora600pro.html)及[规格书](https://www.nicerf.com/pdf/lora600pro100mw-lora-wireless-transceiver-data-transmission-module-v4.2.pdf)。文件名、修订记录及第 3 页页脚为 V4.2，第 4–5、20 页页脚为 V4.1，实际文件版本待核。

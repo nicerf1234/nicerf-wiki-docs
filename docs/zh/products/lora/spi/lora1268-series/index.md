@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/lora/spi/lora1268-series/`。
 - 来源：[LoRa1268 产品页](https://www.nicerf.com/lora-module/sx1268-wireless-module-lora1268.html)及[LoRa126X 规格书 V2.3](https://www.nicerf.com/pdf/lora126x-160mw-low-power-consumption-wireless-transceiver-module-v2.3.pdf)；[LoRa1268F30 产品页](https://www.nicerf.com/lora-module/sx1268-wireless-module-lora1268f30.html)及[LoRa126XF30 规格书 V2.5](https://www.nicerf.com/pdf/lora126xf30-2w-high-power-wireless-transceiver-module-v2.5.pdf)；[LoRa1268F30-Mini 产品页](https://www.nicerf.com/lora-module/lora1268F30-Mini.html)及[Mini 规格书 V2.2](https://www.nicerf.com/pdf/lora1268f30-mini-high-performance-small-size-1w-lora-module-v2.2.pdf)。

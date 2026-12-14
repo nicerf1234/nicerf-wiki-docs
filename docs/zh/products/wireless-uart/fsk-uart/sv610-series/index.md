@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-uart/fsk-uart/sv610-series/`。
 - 来源：[SV610 产品页](https://www.nicerf.com/gfsk-modulation/rf-transmitter-and-receiver-sv610.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv610-100mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV610PRO 产品页](https://www.nicerf.com/uart-transceiver-module/wireless-transmission-module-sv610pro.html)及[规格书](https://www.nicerf.com/pdf/sv610pro-low-power-high-speed-mesh-wireless-data-transceiver-v1.0.pdf)。SV610PRO 文件名及修订记录为 V1.0，正文页脚为 Rev 5.0，文件版本待核。

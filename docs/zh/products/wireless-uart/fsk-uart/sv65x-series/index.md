@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-uart/fsk-uart/sv65x-series/`。
 - 来源：[SV650 产品页](https://www.nicerf.com/uart-transceiver-module/rf-transceiver-module-sv650.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv650-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV651 产品页](https://www.nicerf.com/uart-transceiver-module/uart-rf-module-sv651.html)及[规格书 V6.1](https://www.nicerf.com/pdf/sv651-500mw-industrial-wireless-data-transceiver-module-v6.1.pdf)；[SV652 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv652.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv652-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV653 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv653.html)及[规格书 V6.1](https://www.nicerf.com/pdf/sv653-700mw-industrial-wireless-data-transceiver-module-v6.1.pdf)；[SV654 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv654.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv654-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)。

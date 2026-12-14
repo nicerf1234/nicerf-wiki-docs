@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/ask/receivers/srx885/`。
 - 来源：[SRX885 产品页](https://www.nicerf.com/ask-modules/ask-receiver-module-srx885.html)及[规格书](https://www.nicerf.com/pdf/srx885-ask-multi-function-decoding-receiver-module-v1.0.pdf)。SRX885 文件名标 V1.0，正文页脚标 V2.2，版本待核。

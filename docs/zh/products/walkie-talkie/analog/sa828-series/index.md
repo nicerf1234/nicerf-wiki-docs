@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/walkie-talkie/analog/sa828-series/`。
 - 来源：[SA828 产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-sa828.html)及[规格书 V2.7](https://www.nicerf.com/pdf/sa828-1.5w-full-featured-miniature-walkie-talkie-module-v2.7.pdf)；[SA828Pro 产品页](https://www.nicerf.com/walkie-talkie-module/sa828pro-walkie-talkie-module.html)及[规格书 V1.0](https://www.nicerf.com/pdf/sa828pro-wireless-data-and-voice-walkie-talkie-module-v1.0.pdf)。

@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-audio/hifi-audio/sa326-series/`。
 - 来源：[SA326 产品页](https://www.nicerf.com/wireless-audio/wireless-audio-module-sa326-low-latency.html)、[SA326F30 产品页](https://www.nicerf.com/wireless-audio/12763.html)及两页关联的[SA326 系列规格书 V1.7](https://www.nicerf.com/pdf/sa326-high-fidelity-wireless-audio-module-v1.7.pdf)。

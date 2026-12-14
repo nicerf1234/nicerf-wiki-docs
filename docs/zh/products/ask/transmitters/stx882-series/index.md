@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/ask/transmitters/stx882-series/`。
 - 来源：[STX882 产品页](https://www.nicerf.com/ask-modules/433mhz-ask-transmitter-module-stx882.html)及[规格书 V2.1](https://www.nicerf.com/pdf/stx882-100mw-high-power-ask-transmitter-module-v2.1.pdf)；[STX882PRO 产品页](https://www.nicerf.com/ask-modules/ask-transmitter-module-stx882pro.html)及[规格书 V1.1](https://www.nicerf.com/pdf/stx882pro-100mw-ultra-thin-ask-transmitter-module-v1.1.pdf)。

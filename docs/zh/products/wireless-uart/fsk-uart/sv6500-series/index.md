@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-uart/fsk-uart/sv6500-series/`。
 - 来源：[SV6500 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv6500.html)及[规格书 V5.2](https://www.nicerf.com/pdf/sv6500-5w-industrial-wireless-data-transceiver-module-v5.2.pdf)；[SV6500Pro 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv6500pro.html)及[规格书 V1.2](https://www.nicerf.com/pdf/sv6500pro-5w-high-rate-long-distance-wireless-transceiver-module-ver1.2.pdf)。

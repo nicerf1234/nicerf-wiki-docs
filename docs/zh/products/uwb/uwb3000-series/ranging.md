@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 来源：[UWB3000F00 产品页](https://www.nicerf.com/uwb/uwb3000f00-low-powertransceiver.html)、[UWB3000F00 规格书 V1.1](https://www.nicerf.com/pdf/uwb3000f00-range-module-datasheet-v1.1.pdf)、[UWB3000Fxx 开发板产品页](https://www.nicerf.com/demo-kit/uwb-moudle-uwb3000fxx-demo.html)和[开发板手册 V1.2](https://www.nicerf.com/pdf/uwb3000fxx-demo-board-user-manual.pdf)。
 

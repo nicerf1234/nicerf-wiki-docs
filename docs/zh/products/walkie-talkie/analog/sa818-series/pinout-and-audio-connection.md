@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 适用范围：只整理 SA818S，其他 SA818 系列型号的差异尚未核对。
 - 来源：[SA818S V1.8 规格书](https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf)第 4、5、10 页；[SA818S 官网产品页](https://www.nicerf.com/walkie-talkie-module/1w-embedded-walkie-talkie-module-sa818s.html)。

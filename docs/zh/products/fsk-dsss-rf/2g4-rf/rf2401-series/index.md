@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/fsk-dsss-rf/2g4-rf/rf2401-series/`。
 - 来源：[RF2401F20 产品页](https://www.nicerf.com/fsk-front-end-module/nrf24l01-module-rf2401f20.html)及[规格书 V3.1](https://www.nicerf.com/pdf/2.4ghz-nrf24l01-ce-fcc-ic-telec-certificated-wireless-transceiver-module-rf2401f20-v3.1.pdf)；[RF2401F27 产品页](https://www.nicerf.com/fsk-front-end-module/2-4-ghz-transmitter-and-receiver-rf2401f27.html)及[规格书 V2.2](https://www.nicerf.com/pdf/400mw-2.4ghz-nrf24l01-wireless-transceiver-module-rf2401f27-v2.2.pdf)；[RF2401PRO 产品页](https://www.nicerf.com/fsk-front-end-module/2-4-ghz-transmitter-and-receiver-rf2401pro.html)及[规格书 V1.2](https://www.nicerf.com/pdf/2.4ghz-nrf24l01-fcc-certificated-2.4ghz-wireless-transceiver-module-rf2401pro-v1.2.pdf)。

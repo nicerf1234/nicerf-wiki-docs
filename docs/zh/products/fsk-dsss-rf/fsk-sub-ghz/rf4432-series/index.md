@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/fsk-dsss-rf/fsk-sub-ghz/rf4432-series/`。
 - 来源：[RF4432](https://www.nicerf.com/fsk-front-end-module/rf-transceiver-module-rf4432.html)、[RF4432PRO-433](https://www.nicerf.com/fsk-front-end-module/433mhz-rf-transmitter-and-receiver-module-rf4432pro.html)、[RF4432PRO-868](https://www.nicerf.com/fsk-front-end-module/rf-transceiver-module-rf4432pro.html)、[RF4432PRO-915](https://www.nicerf.com/fsk-front-end-module/si4432-wireless-module-rf4432pro.html)和 [RF4432X1](https://www.nicerf.com/fsk-front-end-module/rf-transmitter-and-receiver-rf4432x1.html) 官网产品页均关联[系列规格书 V3.2](https://www.nicerf.com/pdf/rf4432-series-100mw-industrial-grade-wireless-transceiver-module-v3.2.pdf)；[RF4432F27 官网产品页](https://www.nicerf.com/fsk-front-end-module/rf-transmitter-and-receiver-module-rf4432f27.html)关联[F27 规格书 V2.4](https://www.nicerf.com/pdf/rf4432f27-500mw-high-power-wireless-transceiver-module-v2.4.pdf)。

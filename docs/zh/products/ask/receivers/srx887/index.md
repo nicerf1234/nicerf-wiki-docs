@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/ask/receivers/srx887/`。
 - 来源：[SRX887 产品页](https://www.nicerf.com/ask-modules/ask-receiver-module-srx887.html)及[规格书 V3.0](https://www.nicerf.com/pdf/srx887-micropower-superheterodyne-receiver-v3.0.pdf)。

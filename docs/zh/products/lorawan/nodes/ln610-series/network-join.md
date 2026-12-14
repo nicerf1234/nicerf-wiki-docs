@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 来源：[LN610 产品页](https://www.nicerf.com/lorawan-gateway/lorawan-node-rf-module-ln610.html)、[LN610 规格书 V2.2](https://www.nicerf.com/pdf/ln610-100mw-lorawan-node-data-transmission-module-v2.2.pdf)、[LG1301-SE 产品页](https://www.nicerf.com/lorawan-gateway/lorawan-gateway-lg1301-se.html)和[LG1301-SE 规格书 V1.1](https://www.nicerf.com/pdf/lg1301-se-lorawan-gateway-datasheet-v1.1.pdf)。
 

@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-uart/fsk-uart/sv-mesh-series/`。
 - 来源：[官网产品页](https://www.nicerf.com/gfsk-modulation/uart-rf-modules-sv-mesh-series.html)和[SV-MESH 系列规格书 V2.1](https://www.nicerf.com/pdf/sv-mesh-series-mesh-network-modules-v2.1.pdf)。

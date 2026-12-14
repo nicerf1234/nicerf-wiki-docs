@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/wireless-audio/full-duplex-voice/sa718f33/`。
 - 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/sa718f33-2w-full-duplex-wireless-data-audio-module.html)及[官网规格书](https://www.nicerf.com/pdf/sa718f33-2w-high-quality-long-range-full-duplex-wireless-data-audio-module-v1.1.pdf)。

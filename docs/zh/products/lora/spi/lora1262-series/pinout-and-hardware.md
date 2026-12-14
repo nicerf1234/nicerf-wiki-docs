@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 适用范围：只整理 LoRa1262-868 和 LoRa1262-915；LoRa1262F30 使用另一份规格书，其硬件差异尚未核对。
 - 来源：[LoRa126X V2.3 规格书](https://www.nicerf.com/pdf/lora126x-160mw-low-power-consumption-wireless-transceiver-module-v2.3.pdf)第 4、7、8 页；[LoRa1262-868 产品页](https://www.nicerf.com/lora-module/868mhz-sx1262-lora-module-lora1262.html)、[LoRa1262-915 产品页](https://www.nicerf.com/lora-module/915mhz-lora-module-lora1262.html)。

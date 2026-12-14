@@ -5,6 +5,10 @@ seoTitle: ""
 image: ""
 ---
 
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
 - 状态：未审核、未发布；工程审核负责人：NiceRF Team。
 - 计划路径：`products/uwb/uwb650-series/`。
 - 来源：UWB650 的[官网产品页](https://www.nicerf.com/uwb/uwb650-module.html)及[规格书 V2.2](https://www.nicerf.com/pdf/uwb650-serial-ranging-communication-and-positioning-module-v2.2.pdf)；UWB650Pro 的[官网产品页](https://www.nicerf.com/uwb/uwb650pro-uwb-module.html)及[规格书 V1.2](https://www.nicerf.com/pdf/uwb650pro-serial-ranging-communication-and-positioning-module-v1.2.pdf)；UWB653Pro 的[官网产品页](https://www.nicerf.com/uwb/uwb653pro-usb-interface-ranging-positioning-module.html)及[规格书 V1.0](https://www.nicerf.com/pdf/uwb653pro-usb-interface-ranging-positioning-module-v1.0.pdf)。三个官网页面均关联[UWB650 上位机手册](https://www.nicerf.com/pdf/uwb650-pc-software-user-manual.pdf)。
