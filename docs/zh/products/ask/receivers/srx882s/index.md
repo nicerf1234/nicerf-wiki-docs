@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/ask/receivers/srx882s/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SRX882S
+
 - 来源：[SRX882S 产品页](https://www.nicerf.com/ask-modules/superheterodyne-receiver-srx882s.html)及[规格书 V1.0](https://www.nicerf.com/pdf/srx882s-micropower-superheterodyne-receiver-module-v1.0.pdf)。
 
 ## 型号与频段范围
@@ -29,3 +33,11 @@ image: ""
 
 - SRX882S 规格书页眉和文件名为 SRX882S，第 3 页概述却写 SRX882；需确认文件适用型号，以及第 4 页两处 ANT 引脚的实际用途。
 - 供电、CS 逻辑、信号电平、实际频段及与发射端互通均需实测核对。
+
+## 相关内容
+
+- [ASK 发射模块（适用关系待核）](/wiki/zh/products/ask/transmitters/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

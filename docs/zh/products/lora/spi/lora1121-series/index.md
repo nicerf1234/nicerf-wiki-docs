@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/lora1121-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa1121F33-2G4
+
 - 来源：[官网产品页](https://www.nicerf.com/lora-module/lora-1121f33-2g4.html)和[LoRa1121F33-2G4 规格书 V1.3](https://www.nicerf.com/pdf/lora1121f33-2g4-2w-high-power-lr1121-module-v1.3.pdf)。
 
 ## 范围与版本
 
-本草稿仅整理 LoRa1121F33-2G4，不能直接套用到 LoRa1121 或 LoRa1121F33-1G9。规格书第 3 页描述 Sub-GHz 和 2.4 GHz 射频及 LR1121 芯片；实际订货频段、协议、固件和天线均需核对，支持某种物理层不等于已完成协议栈或平台接入。
+本页仅整理 LoRa1121F33-2G4，不能直接套用到 LoRa1121 或 LoRa1121F33-1G9。规格书第 3 页描述 Sub-GHz 和 2.4 GHz 射频及 LR1121 芯片；实际订货频段、协议、固件和天线均需核对，支持某种物理层不等于已完成协议栈或平台接入。
 
 ## 参数与引脚资料
 
@@ -30,3 +34,17 @@ image: ""
 - 同为 F33-2G4 的 LoRa2021F33-2G4，规格书所列第 9 / 10 脚射频用途与本型号相反；不能仅凭外形或名称复用接线。
 - 第 3 页 Sub-GHz 灵敏度写 −144 dBm，第 4 页同条件表格写 −142 dBm；需确认测试条件与指标。
 - Sub-GHz 定制频率、不同频段功率、天线、供电和固件协议栈的适用范围均未经过工程审核或实测。
+
+## 其他相关型号
+
+以下型号尚未完成差异和资料审核，本页的具体参数及接线说明不自动适用于这些型号。
+
+- [LoRa1121 官网产品页](https://www.nicerf.com/lora-module/lora1121-module.html)
+- [LoRa1121F33-1G9 官网产品页](https://www.nicerf.com/lora-module/lora-1121f33-1g9.html)
+
+## 相关内容
+
+- [LoRa2021F33-2G4 资料预览](/wiki/zh/products/lora/spi/lora2021-series/)
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

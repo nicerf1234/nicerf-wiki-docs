@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa878/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA878
+
 - 来源：[SA878 产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-sa878.html)及[规格书 V1.5](https://www.nicerf.com/pdf/sa878-2w-embedded-small-size-walkie-talkie-module-v1.5.pdf)。
 
 ## 参数与接口
@@ -27,3 +31,11 @@ image: ""
 
 - 第 3 页的 1.6 W / 1.8 W 与第 4 页高、低功率 dBm 数值的对应关系需确认；核对电源峰值、散热和实际射频功率。
 - 核对 PTT、CS、音频功放、+3.3 V 输出、串口电平和固件；与 SA868S 或其他对讲设备的互通尚未实测。
+
+## 相关内容
+
+- [SA868S 资料预览（互通待核）](/wiki/zh/products/walkie-talkie/analog/sa868s/)
+- [对讲机故障入口](/wiki/zh/troubleshooting/by-product/walkie-talkie/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

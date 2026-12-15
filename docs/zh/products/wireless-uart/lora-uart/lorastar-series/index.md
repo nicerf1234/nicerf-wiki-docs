@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lorastar-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理范围：** LoRaStar 系列资料；原 CMS 型号字段为 SX_TEST，真实型号待确认。
+
 - 来源：[官网产品页](https://www.nicerf.com/lora-modulation/uart-lora-module-lorastar-series.html)和[LoRaStar 系列规格书 V1.4](https://www.nicerf.com/pdf/lorastar-series-star-network-serial-wireless-transmission-module-v1.4.pdf)。
 
 ## 适用范围与组网
@@ -36,3 +40,11 @@ image: ""
 - 第 19 页 LoRaStar610 配图的板面文字为 LoRa610PRO；图片和引脚定义是否适用于该型号需确认。第 20 页 LoRaStar6500 的 TXD / RXD 对接描述也需按接口和实物核对。
 - 文件页脚和文件名为 V1.4，第 2 页修订记录的最后一项却标 V1.1；需确认修订记录、频段表和当前发布版本。
 - 官网目录记录的真实型号、各选项、组网能力、配件和软件适用性均未完成工程审核或实测。
+
+## 相关内容
+
+- [星型组网模块](/wiki/zh/products/wireless-uart/star/)
+- [UART 调试](/wiki/zh/guides/development/uart-debugging/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

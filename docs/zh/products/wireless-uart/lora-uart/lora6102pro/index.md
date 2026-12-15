@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora6102pro/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa6102Pro
+
 - 来源：[LoRa6102Pro 产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6102pro.html)及[规格书 V4.2](https://www.nicerf.com/pdf/lora6102pro-1w-lora-wireless-transceiver-data-transmission-module-v4.2.pdf)。
 
 ## 参数与接口
@@ -29,3 +33,11 @@ image: ""
 
 - 第 19 页写默认版 CS 高电平或悬空通信、低电平休眠；低功耗版却写低电平通信、高电平或悬空休眠。两版识别和控制方式需核对；第 4 页和第 19 页的休眠电流数值及条件也不同。
 - 确认接口类型、电源峰值、功率、天线、频段与认证；Mesh、配置指令和与其他 LoRa 数传产品的兼容性均未实测。
+
+## 相关内容
+
+- [LoRa6103Pro 资料预览（互通待核）](/wiki/zh/products/wireless-uart/lora-uart/lora6103pro/)
+- [LoRa6200 系列资料预览（互通待核）](/wiki/zh/products/wireless-uart/lora-uart/lora6200-series/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv611/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV611
+
 - 来源：[SV611 产品页](https://www.nicerf.com/uart-transceiver-module/rf-module-sv611.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv611-100mw-industrial-wireless-data-transceiver-module-v5.1.pdf)。
 
 ## 型号与参数
 
-规格书第 3 页列出 SV611-TTL、SV611-232 和 SV611-485 接口版本，订货时需确认实际接口；本草稿不将 TTL、RS232、RS485 的电气电平视为相同。第 4 页注明 CS / SET 为 3.3 V 接口，SV611-TTL 的 TXD / RXD 也为 3.3 V。
+规格书第 3 页列出 SV611-TTL、SV611-232 和 SV611-485 接口版本，订货时需确认实际接口；本页不将 TTL、RS232、RS485 的电气电平视为相同。第 4 页注明 CS / SET 为 3.3 V 接口，SV611-TTL 的 TXD / RXD 也为 3.3 V。
 
 | 项目 | 规格书摘录 |
 | --- | --- |
@@ -32,3 +36,12 @@ image: ""
 
 - 确认默认版和定制版的识别方法、CS / NC 功能、自复位能力及休眠电流测试条件。
 - 核对 TTL / RS232 / RS485 的具体接线、电平、固件和配件；与 SV610、SV65x 或其他模块的通信兼容性尚未验证。
+
+## 相关内容
+
+- [SV610 / SV610PRO 资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv610-series/)
+- [SV611 / SV651 开发板资料（适用关系待核）](/wiki/zh/accessories/demo-kits/wireless-uart/#demo-demo-board-for-uart-rf-module)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/uwb/uwb3000-series/`。
-- 本草稿分别整理 UWB3000F00、UWB3000F00-X1、UWB3000F27 和 UWB3000F33；参数、引脚及天线连接不能跨型号套用。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** UWB3000F00、UWB3000F00-X1、UWB3000F27、UWB3000F33
+
+- 本页分别整理 UWB3000F00、UWB3000F00-X1、UWB3000F27 和 UWB3000F33；参数、引脚及天线连接不能跨型号套用。
 - 来源：UWB3000F00 的[官网产品页](https://www.nicerf.com/uwb/uwb3000f00-low-powertransceiver.html)及[规格书 V1.1](https://www.nicerf.com/pdf/uwb3000f00-range-module-datasheet-v1.1.pdf)；UWB3000F00-X1 的[官网产品页](https://www.nicerf.com/uwb/uwb3000f00-x1.html)及[规格书 V1.1](https://www.nicerf.com/pdf/uwb3000f00-x1-indoor-and-outdoor-positioning-and-ranging-module-v1.1.pdf)；UWB3000F27 的[官网产品页](https://www.nicerf.com/uwb/uwb-module-uwb3000f27.html)及[规格书 V1.3](https://www.nicerf.com/pdf/uwb3000f27-500mw-range-module-datasheet-v1.3.pdf)；UWB3000F33 的[官网产品页](https://www.nicerf.com/uwb/uwb3000f33-2w-uwb-ranging-module.html)及[规格书](https://www.nicerf.com/pdf/uwb3000f33-2w-range-module-datasheet-v1.0.pdf)。F33 文件名标 V1.0，正文页脚标 V1.1，版本待核。
 
 ## 型号差异
@@ -72,3 +76,12 @@ F33 规格书第 6 页区分 UWB3000F33 与 UWB3000F33-SMA，称可按结构选�
 - 确认可公开的 SDK、例程及适用版本，完成工程审核。
 - F00、F00-X1、F27 和 F33 的规格书分别将 IRQ 的 I/O 栏标为 DI，描述却称其为输出；需逐型号确认实物方向、休眠状态及外部电路。
 - F33 规格书文件名标 V1.0，正文页脚为 V1.1；需确认文件版本及两种射频端口的实际连接。F27 / F33 的连续发射与测距电流、实际峰值和测试条件也需核对。
+
+## 相关内容
+
+- [UWB3000F00 开发板测距资料预览](/wiki/zh/products/uwb/uwb3000-series/ranging/)
+- [UWB3000Fxx 开发板资料（待核）](/wiki/zh/accessories/demo-kits/uwb/#demo-uwb-moudle-uwb3000fxx-demo)
+- [射频 PCB 布局](/wiki/zh/guides/hardware-design/rf-pcb-layout/)
+- [通信距离测试](/wiki/zh/guides/testing/wireless-range-test/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

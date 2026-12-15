@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/lora1268-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa1268、LoRa1268F30、LoRa1268F30-Mini
+
 - 来源：[LoRa1268 产品页](https://www.nicerf.com/lora-module/sx1268-wireless-module-lora1268.html)及[LoRa126X 规格书 V2.3](https://www.nicerf.com/pdf/lora126x-160mw-low-power-consumption-wireless-transceiver-module-v2.3.pdf)；[LoRa1268F30 产品页](https://www.nicerf.com/lora-module/sx1268-wireless-module-lora1268f30.html)及[LoRa126XF30 规格书 V2.5](https://www.nicerf.com/pdf/lora126xf30-2w-high-power-wireless-transceiver-module-v2.5.pdf)；[LoRa1268F30-Mini 产品页](https://www.nicerf.com/lora-module/lora1268F30-Mini.html)及[Mini 规格书 V2.2](https://www.nicerf.com/pdf/lora1268f30-mini-high-performance-small-size-1w-lora-module-v2.2.pdf)。
 
 ## 范围与型号差异
 
-本草稿分别整理 LoRa1268、LoRa1268F30 和 LoRa1268F30-Mini；三款的供电、功率、引脚和射频版本不同，不能按同一电路直接替换。具体订货、固件和互通条件尚未实测。
+本页分别整理 LoRa1268、LoRa1268F30 和 LoRa1268F30-Mini；三款的供电、功率、引脚和射频版本不同，不能按同一电路直接替换。具体订货、固件和互通条件尚未实测。
 
 标准版规格书第 3 页列出 LoRa1268-433 和 LoRa1268-470；F30 规格书第 3 页另列 LoRa1268F30 与 LoRa1268F30-T，分别描述普通晶振与 TCXO。型号后缀、实际晶振和频段需按订货版本确认，不能推断每台设备覆盖全部可定制范围。
 
@@ -42,3 +46,11 @@ image: ""
 - Mini 第 4 页写功放 VCC 为 3–4.2 V，第 7 页 VCC 引脚写 3.7–4.2 V；5 脚 `+3.3V` 的 I/O 列标 O，描述却称射频芯片电源输入，16 脚 SCK 的 I/O 列也标 O。实际电源、电平和引脚方向须先确认。
 - Mini 第 4 页在 4 V、30 dBm 条件下写发射电流小于 1000 mA，同页不同功率档表列出 1000、1040 和 1080 mA，并建议最高使用档位 6；需按实际档位、波形和供电能力复核。
 - 核对三款的频段、射频功率、天线、驱动和认证适用范围；LoRa1268F30-Mini 的高灵敏度宣传值与第 4 页表格使用条件也需说明，现场效果尚未实测。
+
+## 相关内容
+
+- [LoRa1262 资料预览](/wiki/zh/products/lora/spi/lora1262-series/)
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

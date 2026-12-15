@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa518/`。
-- 本草稿仅整理 SA518；不将该模块的接口或操作直接套用于 SA528 或其他型号。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA518
+
+- 本页仅整理 SA518；不将该模块的接口或操作直接套用于 SA528 或其他型号。
 - 来源：[SA518 V1.1 规格书](https://www.nicerf.com/pdf/sa518-1w-uv-dual-frequency-walkie-talkie-module-v1.1.pdf)、[官网产品页](https://www.nicerf.com/walkie-talkie-module/sa518-uv-dual-frequency-walkie-talkie-module.html)。
 
 ## 用途与规格
@@ -50,3 +54,10 @@ image: ""
 - 核对不同工作电压、频点和功率下的电源电流，确认实际硬件、固件与控制电平。
 - 实测语音、数据、串口指令与 VOX 定制版本；确认天线、音频电路和合法工作频率。
 - 核对第 8 页 UPDATE 引脚的 I/O 标记与控制说明、休眠控制和串口连接。
+
+## 相关内容
+
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

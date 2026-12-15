@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/lora1262-series/`。
-- 本草稿分别整理 LoRa1262-868、LoRa1262-915 和 LoRa1262F30，不能把普通版的硬件连接套用于 F30。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa1262-868、LoRa1262-915、LoRa1262F30
+
+- 本页分别整理 LoRa1262-868、LoRa1262-915 和 LoRa1262F30，不能把普通版的硬件连接套用于 F30。
 - 来源：[LoRa126X V2.3 规格书](https://www.nicerf.com/pdf/lora126x-160mw-low-power-consumption-wireless-transceiver-module-v2.3.pdf)、[868 产品页](https://www.nicerf.com/lora-module/868mhz-sx1262-lora-module-lora1262.html)、[915 产品页](https://www.nicerf.com/lora-module/915mhz-lora-module-lora1262.html)；[LoRa1262F30 产品页](https://www.nicerf.com/lora-module/sx1262-lora-module-lora1262f30.html)及[LoRa126XF30 V2.5 规格书](https://www.nicerf.com/pdf/lora126xf30-2w-high-power-wireless-transceiver-module-v2.5.pdf)。
 
 ## LoRa1262-868 / 915：概述与参数
@@ -63,3 +67,12 @@ F30 第 4 页按频段列发射功率和电流：在 5 V、30 dBm 条件下，43
 - 核对 F30 的电源、功率、NRESET 描述、230 / 240 MHz 订货差异及实际型号；确认系列合写方式。
 - 实测快速上手、驱动、接线及兼容配件；由 NiceRF Team 审核并确认维护分工。
 - 确认默认 868/915 MHz 版本与可定制频率范围的关系、TCXO 配置，以及认证文件对应的实际硬件版本。
+
+## 相关内容
+
+- [引脚与硬件连接（仅 LoRa1262-868 / 915）](/wiki/zh/products/lora/spi/lora1262-series/pinout-and-hardware/)
+- [LoRa1262 开发板资料（适用型号待核）](/wiki/zh/accessories/demo-kits/lora/#demo-demo-board-for-lora-module-lora1262)
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

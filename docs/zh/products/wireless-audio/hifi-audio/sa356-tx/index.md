@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/hifi-audio/sa356-tx/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA356-TX
+
 - 来源：[SA356-TX 产品页](https://www.nicerf.com/wireless-audio/wireless-audio-transmitter-module-sa356-tx.html)及[规格书 V1.2](https://www.nicerf.com/pdf/sa356-tx-5w-high-fidelity-wireless-audio-module-v1.2.pdf)。
 
 ## 参数与接口
@@ -28,3 +32,11 @@ image: ""
 
 - 核对实际频点、射频功率、供电峰值、散热、天线和地区认证。
 - 核对 SA326-RX 与本型号的频段、固件及配对方式；麦克风、音频接口、USB 软件和传输质量均未实测。
+
+## 相关内容
+
+- [SA326 接收板资料预览（互通待核）](/wiki/zh/products/wireless-audio/hifi-audio/sa326-series/)
+- [无线音频故障入口](/wiki/zh/troubleshooting/by-product/wireless-audio/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

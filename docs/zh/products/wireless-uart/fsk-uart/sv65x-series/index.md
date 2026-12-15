@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv65x-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV650、SV651、SV652、SV653、SV654
+
 - 来源：[SV650 产品页](https://www.nicerf.com/uart-transceiver-module/rf-transceiver-module-sv650.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv650-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV651 产品页](https://www.nicerf.com/uart-transceiver-module/uart-rf-module-sv651.html)及[规格书 V6.1](https://www.nicerf.com/pdf/sv651-500mw-industrial-wireless-data-transceiver-module-v6.1.pdf)；[SV652 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv652.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv652-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV653 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv653.html)及[规格书 V6.1](https://www.nicerf.com/pdf/sv653-700mw-industrial-wireless-data-transceiver-module-v6.1.pdf)；[SV654 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv654.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv654-500mw-industrial-wireless-data-transceiver-module-v5.1.pdf)。
 
 ## 型号、接口与供电
 
-本草稿分别整理五条官网目录记录。每款的接口、供电、频段和固件版本需按订货资料核对，不能把一种接口的接线方法套用于另一种接口。下表为各规格书第 3–4 页的资料摘录，不代表实测结果。
+本页分别整理五条官网目录记录。每款的接口、供电、频段和固件版本需按订货资料核对，不能把一种接口的接线方法套用于另一种接口。下表为各规格书第 3–4 页的资料摘录，不代表实测结果。
 
 | 型号 | 规格书所列接口 | 工作电压 | 功率及发射电流资料 |
 | --- | --- | --- | --- |
@@ -38,3 +42,12 @@ SV650 规格书第 3 页列出 SV650-TTL、SV650-485；SV651 列出 SV651-TTL、
 - SV650 和 SV652 第 4 页上限为 +27 dBm，第 12 页设置功率表出现 +28 dBm；确认表格和适用版本。
 - SV651 第 4、13 页将休眠描述为定制版本；SV652 第 4 页列出 TTL 休眠电流，第 13 页却写默认版本 CS / NC 悬空、定制休眠版本不含自复位功能。确认各版本能否休眠及其控制方式。
 - 五款的固件参数、接口引脚、电源峰值、认证、配件和彼此互通均未实测；SV-MESH 是另列的组网版本，不能据此假设与本页设备互通。
+
+## 相关内容
+
+- [SV-MESH 组网资料预览（不同版本，互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv-mesh-series/)
+- [SV611 / SV651 开发板资料（适用关系待核）](/wiki/zh/accessories/demo-kits/wireless-uart/#demo-demo-board-for-uart-rf-module)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

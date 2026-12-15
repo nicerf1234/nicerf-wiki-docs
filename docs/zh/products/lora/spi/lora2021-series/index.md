@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/lora2021-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa2021F33-2G4、LoRa2021
+
 - 来源：[官网产品页](https://www.nicerf.com/lora-module/lora2021f33-2g4.html)和[LoRa2021F33-2G4 规格书 V1.3](https://www.nicerf.com/pdf/lora2021f33-2g4-2w-high-power-high-speed-multi-band-lr2021-wireless-communication-module-v1.3.pdf)。
 - 普通 LoRa2021 来源：[官网产品页](https://www.nicerf.com/lora-module/lora2021.html)及[规格书 V1.3](https://www.nicerf.com/pdf/lora2021-ce-fcc-certified-dual-band-lora-wireless-communication-module-v1.3.pdf)。
 
@@ -42,3 +46,10 @@ image: ""
 - 第 3 页写 Sub-GHz 灵敏度最高 −144 dBm，第 5 页同条件表格写 −143 dBm；需确认指标及测试条件。第 5 页 2.4 GHz 灵敏度还区分 Bypass ON / OFF，实际配置需核对。
 - 频段与天线匹配、协议栈授权和软件、休眠时 MCU 引脚状态、功放设置及实物性能尚未审核或验证。
 - 普通 LoRa2021 的 433 MHz 发射电流表、演示板图片中的 LoRa1121 名称、认证及软件适用性需核对；两款电源、引脚和互通均未实测。
+
+## 相关内容
+
+- [LoRa1121F33-2G4 资料预览](/wiki/zh/products/lora/spi/lora1121-series/)
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

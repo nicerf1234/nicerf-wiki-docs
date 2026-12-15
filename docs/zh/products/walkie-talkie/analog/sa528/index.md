@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa528/`。
-- 本草稿仅整理 SA528；不将其板级接口直接套用于 SA518 或其他型号。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA528
+
+- 本页仅整理 SA528；不将其板级接口直接套用于 SA518 或其他型号。
 - 来源：[SA528 V1.1 规格书](https://www.nicerf.com/pdf/sa528-uv-dual-band-wireless-data-and-voice-walkie-talkie-module-v1.1.pdf)、[官网产品页](https://www.nicerf.com/walkie-talkie-module/sa528-uv-dual-band-wireless-data-voice-walkie-talkie-module.html)。规格书封面页脚标 V1.0，修订记录及后续页标 V1.1，资料版本需确认。
 
 ## 用途与规格
@@ -51,3 +55,10 @@ image: ""
 - 确认规格书封面与修订记录版本、实物板级引脚、扬声器接法和麦克风偏置。
 - 核对发射电流及测试模式，实测电源、语音、数据、PTT、休眠和配置软件。
 - 确认 15 脚 `SKPN` 名称、16 脚所提 SA518 型号及其对 SA528 的适用性。
+
+## 相关内容
+
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

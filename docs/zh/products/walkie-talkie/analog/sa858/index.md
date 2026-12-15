@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa858/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA858
+
 - 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-sa858.html)和[SA858 规格书 V1.8](https://www.nicerf.com/pdf/sa858-4w-full-featured-miniature-walkie-talkie-module-v1.8.pdf)。
 
 ## 版本与选型
 
-本草稿仅整理 SA858 的公开资料。规格书第 3–4 页将 UHF 400–480 MHz 和 VHF 134–174 MHz 列为不同频段选项；订货版本需核对，不能认为同一模块同时覆盖两段。规格书描述最高 4 W、高低功率选择和 12.5 / 25 kHz 带宽；实际功率随电压、频段和版本变化。
+本页仅整理 SA858 的公开资料。规格书第 3–4 页将 UHF 400–480 MHz 和 VHF 134–174 MHz 列为不同频段选项；订货版本需核对，不能认为同一模块同时覆盖两段。规格书描述最高 4 W、高低功率选择和 12.5 / 25 kHz 带宽；实际功率随电压、频段和版本变化。
 
 第 10、13 页列出 SA858A（带散热器）、SA858B（不带散热器）及 SA858-PJ 配件板；具体供货、散热、线缆和配套关系仍需确认。
 
@@ -33,3 +37,10 @@ image: ""
 - 第 7 页型号查询示例的文字返回 SA858，但相邻十六进制字节解码为另一型号；命令、回复及固件适用性需实测。
 - 第 11 页 `VOXEN` 的名称与文字所称音量使能含义需确认；H/L、PD、PTT、信道控制和音频接线也需核对。
 - 确认 SA858A / SA858B、SA858-PJ、配套天线、散热要求、频段和上位机软件的实际版本与兼容性。
+
+## 相关内容
+
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

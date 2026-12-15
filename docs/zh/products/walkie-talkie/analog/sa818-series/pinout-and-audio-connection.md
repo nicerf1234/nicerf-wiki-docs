@@ -5,7 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
+**当前整理的型号：** SA818S
+
 - 适用范围：只整理 SA818S，其他 SA818 系列型号的差异尚未核对。
 - 来源：[SA818S V1.8 规格书](https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf)第 4、5、10 页；[SA818S 官网产品页](https://www.nicerf.com/walkie-talkie-module/1w-embedded-walkie-talkie-module-sa818s.html)。
 
@@ -43,3 +48,7 @@ image: ""
 规格书第 4 页表格列出音频输出幅度典型值 700 mV、输出阻抗典型值 200 Ω；这两行未标明测量条件或幅度定义，不能直接作为功放输入范围的完整依据。
 
 连接前需要确认麦克风或线路输入电路、功放使能极性、音频电平与供电。音频链路、PTT 操作以及实际发射接收尚未实测；串口设置和规格书中的命令差异见产品资料预览。
+
+[返回产品资料](/wiki/zh/products/walkie-talkie/analog/sa818-series/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

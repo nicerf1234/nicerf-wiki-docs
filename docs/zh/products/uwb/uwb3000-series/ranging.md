@@ -5,7 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
+**当前整理的型号：** UWB3000F00
+
 - 来源：[UWB3000F00 产品页](https://www.nicerf.com/uwb/uwb3000f00-low-powertransceiver.html)、[UWB3000F00 规格书 V1.1](https://www.nicerf.com/pdf/uwb3000f00-range-module-datasheet-v1.1.pdf)、[UWB3000Fxx 开发板产品页](https://www.nicerf.com/demo-kit/uwb-moudle-uwb3000fxx-demo.html)和[开发板手册 V1.2](https://www.nicerf.com/pdf/uwb3000fxx-demo-board-user-manual.pdf)。
 
 ## 适用范围
@@ -36,3 +41,7 @@ image: ""
 - 确认 UWB3000F00 的 IRQ 引脚方向及连接电路；规格书第 5 页 I/O 栏标为 DI，描述却称中断输出。
 
 [返回开发板资料入口](/wiki/zh/accessories/demo-kits/uwb/#demo-uwb-moudle-uwb3000fxx-demo)
+
+[返回产品资料](/wiki/zh/products/uwb/uwb3000-series/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

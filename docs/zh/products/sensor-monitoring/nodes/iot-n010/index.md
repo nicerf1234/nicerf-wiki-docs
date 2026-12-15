@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/sensor-monitoring/nodes/iot-n010/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** IOT-N010
+
 - 来源：[官网产品页](https://www.nicerf.com/sensor-monitoring/sensor-monitoring-node-iot-n010.html)、[节点规格书 V1.2](https://www.nicerf.com/pdf/iot-n010-low-power-multi-sensor-monitoring-node-v1.2.pdf)和[官网关联的 IOT 使用手册](https://www.nicerf.com/pdf/iot-user-manual.pdf)。
 
 ## 系统与适用范围
 
-本草稿仅整理 IOT-N010 节点资料，不自动适用于 IOT-THS010。规格书第 3 页将其与 IOT-G010 网关列为传感器监测系统组成部分；第 4 页列 GFSK，并描述节点定时唤醒、串口数据和可配置的参数。网关与节点的硬件、固件版本及实际通信条件尚待核实。
+本页仅整理 IOT-N010 节点资料，不自动适用于 IOT-THS010。规格书第 3 页将其与 IOT-G010 网关列为传感器监测系统组成部分；第 4 页列 GFSK，并描述节点定时唤醒、串口数据和可配置的参数。网关与节点的硬件、固件版本及实际通信条件尚待核实。
 
 | 项目 | 规格书摘录 | 条件与来源 |
 | --- | --- | --- |
@@ -44,3 +48,10 @@ image: ""
 - 节点规格书第 7 页分别使用 `Repeater_num` 和 `re_tx_num` 描述重发次数；节点 `node_cycle` 与网关 `poll_interval` 的对应关系及协议版本需确认。
 - 网关规格书内的无线速率上限、网关与使用手册的串口速率存在不同写法；实际网关和节点能共同使用的设置需核对。
 - 节点与网关、传感器、电源和天线的配套关系、升级及双向数据流程尚未实测，官网关联压缩包的实际内容与适用性尚未核对。
+
+## 相关内容
+
+- [IOT-G010 网关资料预览](/wiki/zh/products/sensor-monitoring/gateway/iot-g010/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

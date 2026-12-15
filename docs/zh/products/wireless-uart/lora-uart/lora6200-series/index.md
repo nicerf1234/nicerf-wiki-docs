@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora6200-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa6200II、LoRa6200Pro
+
 - 来源：[LoRa6200II 产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6200ii.html)及[规格书 V1.2](https://www.nicerf.com/pdf/lora6200ii-2w-high-rate-lora-uart-module-v1.2.pdf)；[LoRa6200Pro 产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6200pro.html)及[规格书 V2.2](https://www.nicerf.com/pdf/lora6200pro-2w-small-size-wide-voltage-serial-port-lora-wireless-networking-module-v2.2.pdf)。
 
 ## 型号与参数
 
-本草稿区分 LoRa6200II 与 LoRa6200Pro。两份规格书都列 TTL / RS232 / RS485 接口选项和 Mesh 模式，但频段、速率、休眠电流及固件描述不同；不能默认互换或互通。
+本页区分 LoRa6200II 与 LoRa6200Pro。两份规格书都列 TTL / RS232 / RS485 接口选项和 Mesh 模式，但频段、速率、休眠电流及固件描述不同；不能默认互换或互通。
 
 | 项目 | LoRa6200II | LoRa6200Pro |
 | --- | --- | --- |
@@ -36,3 +40,11 @@ LoRa6200II 第 17 页、LoRa6200Pro 第 18 页均列出 1 VCC、2 GND、3 TXD/A�
 - LoRa6200II 第 7 页写 CS 高电平休眠，第 17 页引脚表却写低电平休眠；须确认实际版本和控制逻辑后才能接线。
 - 确认 LoRa6200II 和 LoRa6200Pro 的接口电平、频段、供电峰值、散热及休眠测试条件；两款的接线和参数不能互相套用。
 - 确认 Mesh 模式、固件、配置软件和与其他 LoRa 数传设备的互通；本次未做硬件或无线测试。
+
+## 相关内容
+
+- [LoRa6102Pro 资料预览（互通待核）](/wiki/zh/products/wireless-uart/lora-uart/lora6102pro/)
+- [Mesh 组网模块](/wiki/zh/products/wireless-uart/mesh/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

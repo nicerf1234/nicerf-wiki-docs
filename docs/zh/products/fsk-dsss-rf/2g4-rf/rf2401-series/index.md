@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/fsk-dsss-rf/2g4-rf/rf2401-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** RF2401F20、RF2401F27、RF2401PRO
+
 - 来源：[RF2401F20 产品页](https://www.nicerf.com/fsk-front-end-module/nrf24l01-module-rf2401f20.html)及[规格书 V3.1](https://www.nicerf.com/pdf/2.4ghz-nrf24l01-ce-fcc-ic-telec-certificated-wireless-transceiver-module-rf2401f20-v3.1.pdf)；[RF2401F27 产品页](https://www.nicerf.com/fsk-front-end-module/2-4-ghz-transmitter-and-receiver-rf2401f27.html)及[规格书 V2.2](https://www.nicerf.com/pdf/400mw-2.4ghz-nrf24l01-wireless-transceiver-module-rf2401f27-v2.2.pdf)；[RF2401PRO 产品页](https://www.nicerf.com/fsk-front-end-module/2-4-ghz-transmitter-and-receiver-rf2401pro.html)及[规格书 V1.2](https://www.nicerf.com/pdf/2.4ghz-nrf24l01-fcc-certificated-2.4ghz-wireless-transceiver-module-rf2401pro-v1.2.pdf)。
 
 ## 适用范围与参数
 
-本草稿分别摘录 RF2401F20、RF2401F27 和 RF2401PRO 三份资料。规格书第 3 页均描述 nRF24L01+、GFSK 和 250 kbps / 1 Mbps / 2 Mbps 选项；设备兼容、固件和实际通信条件尚未验证。
+本页分别摘录 RF2401F20、RF2401F27 和 RF2401PRO 三份资料。规格书第 3 页均描述 nRF24L01+、GFSK 和 250 kbps / 1 Mbps / 2 Mbps 选项；设备兼容、固件和实际通信条件尚未验证。
 
 | 项目 | RF2401F20 | RF2401F27 | RF2401PRO |
 | --- | --- | --- | --- |
@@ -42,3 +46,11 @@ F27 规格书第 5 页称 5 V 供电时 I/O 高电平为 3.3 V；实际主机电
 - F27 第 5 页对数据速率和功率档位的文字使用 MHz / kHz，而第 3–4 页用 kbps / Mbps 描述数据速率；需确认单位和实际可用档位。F20 第 4 页列功率档 3 对应 20 dBm，第 5 页布局图附注却写功率档设为 2 或以下；适用条件需核对。
 - F20 和 PRO 的官网标题或规格书提及认证；具体订货型号、地区、证书版本及有效性尚未核验，不将说明等同当前认证结论。
 - 核对各型号供电、引脚、射频功率、天线和软件配置；配件及其他无线设备的互通尚未实测。
+
+## 相关内容
+
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

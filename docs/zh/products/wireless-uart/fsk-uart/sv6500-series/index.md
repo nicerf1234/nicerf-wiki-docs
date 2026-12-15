@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv6500-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV6500、SV6500Pro
+
 - 来源：[SV6500 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv6500.html)及[规格书 V5.2](https://www.nicerf.com/pdf/sv6500-5w-industrial-wireless-data-transceiver-module-v5.2.pdf)；[SV6500Pro 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv6500pro.html)及[规格书 V1.2](https://www.nicerf.com/pdf/sv6500pro-5w-high-rate-long-distance-wireless-transceiver-module-ver1.2.pdf)。
 
 ## 型号与参数
 
-本草稿区分 SV6500 和 SV6500Pro。两份规格书均列 TTL / RS232 / RS485 接口选项，但空中速率、组网描述与 CS 功能不同；实际接口、固件和接线需分别确认。
+本页区分 SV6500 和 SV6500Pro。两份规格书均列 TTL / RS232 / RS485 接口选项，但空中速率、组网描述与 CS 功能不同；实际接口、固件和接线需分别确认。
 
 | 项目 | SV6500 | SV6500Pro |
 | --- | --- | --- |
@@ -36,3 +40,12 @@ SV6500Pro 第 3 页提到 Mesh，第 12 页列普通 / Mesh 模式及节点、�
 - SV6500 的概述 1 W 与参数上限 +37 dBm 不同；确认硬件版本、实测功率及测试条件。
 - 确认 SV6500 的 <5 mA 与定制版 <5 μA 所对应的版本及条件；核对两款 CS、串口信号方向和接口电平。
 - 确认 SV6500Pro 的 FSK / 4FSK、Mesh 功能、固件、与其他型号的互通、射频频段、散热和认证。两款均未进行实物接线或无线测试。
+
+## 相关内容
+
+- [SV6300 资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv6300/)
+- [SV-MESH 组网资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv-mesh-series/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

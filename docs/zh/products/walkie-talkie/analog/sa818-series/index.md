@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa818-series/`。
-- 本草稿仅整理 SA818S，未核对 SA818Pro、SA818S-CE、SA818S-RX 的差异。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA818S
+
+- 本页仅整理 SA818S，未核对 SA818Pro、SA818S-CE、SA818S-RX 的差异。
 - 来源：[SA818S V1.8 规格书](https://www.nicerf.com/pdf/sa818s-1w-embedded-walkie-talkie-module-v1.8.pdf)及[官网产品页](https://www.nicerf.com/walkie-talkie-module/1w-embedded-walkie-talkie-module-sa818s.html)。
 
 ## 概述与参数
@@ -46,7 +50,7 @@ VBAT 为 8 脚，GND 为 9、10 脚，ANT 为 12 脚；PTT 低电平发射、高
 应答：+DMOCONNECT:0<CR><LF>
 ```
 
-第 6–7 页列出的 `AT+DMOSETGROUP` 可设置带宽、发射和接收频率、发射及接收亚音、静噪等级；第 9–10 页列出读取组参数及软件版本的命令。写入前需确认实际模块的频段、固件、合法频率和参数范围；本草稿不提供未经实测的整套配置步骤。
+第 6–7 页列出的 `AT+DMOSETGROUP` 可设置带宽、发射和接收频率、发射及接收亚音、静噪等级；第 9–10 页列出读取组参数及软件版本的命令。写入前需确认实际模块的频段、固件、合法频率和参数范围；本页不提供未经实测的整套配置步骤。
 
 ## 待工程核对
 
@@ -55,3 +59,19 @@ VBAT 为 8 脚，GND 为 9、10 脚，ANT 为 12 脚；PTT 低电平发射、高
 - 确认不同订货频段及定制版本、串口电平、休眠操作和电源瞬态要求。规格书第 3 页提到与 SA818 接口兼容，但本稿未核实所有版本。
 - 第 5 页称命令均以 `AT` 开头，但第 6、8 页又列出 `S+`、`RSSI?` 形式；第 8 页 RSSI 标题、格式及响应示例也存在写法差异。需依据实际固件确认指令及返回格式。
 - 第 9 页读取组参数的返回格式使用等号，示例使用冒号；需确认实际格式及适用固件版本。
+
+## 其他相关型号
+
+以下型号尚未完成差异和资料审核，本页的具体参数及接线说明不自动适用于这些型号。
+
+- [SA818Pro 官网产品页](https://www.nicerf.com/walkie-talkie-module/sa818pro-walkie-talkie-module.html)
+- [SA818S-CE 官网产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-sa818s-ce.html)
+
+## 相关内容
+
+- [引脚与音频连接](/wiki/zh/products/walkie-talkie/analog/sa818-series/pinout-and-audio-connection/)
+- [SA818S 开发板资料（待核）](/wiki/zh/accessories/demo-kits/walkie-talkie/#demo-demo-board-for-sa818s)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

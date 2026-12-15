@@ -5,7 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
+**当前整理的型号：** LoRa1262-868、LoRa1262-915
+
 - 适用范围：只整理 LoRa1262-868 和 LoRa1262-915；LoRa1262F30 使用另一份规格书，其硬件差异尚未核对。
 - 来源：[LoRa126X V2.3 规格书](https://www.nicerf.com/pdf/lora126x-160mw-low-power-consumption-wireless-transceiver-module-v2.3.pdf)第 4、7、8 页；[LoRa1262-868 产品页](https://www.nicerf.com/lora-module/868mhz-sx1262-lora-module-lora1262.html)、[LoRa1262-915 产品页](https://www.nicerf.com/lora-module/915mhz-lora-module-lora1262.html)。
 
@@ -46,3 +51,7 @@ image: ""
 4. 上电前检查供电极性、焊接、天线及控制器接线。SPI 初始化、收发代码和具体控制器接线尚未经过实测，不能据此认定通信已验证。
 
 相关排查可参考[无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)；控制器侧一般方法见 [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)。
+
+[返回产品资料](/wiki/zh/products/lora/spi/lora1262-series/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

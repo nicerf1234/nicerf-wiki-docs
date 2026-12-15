@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/hifi-audio/sa326-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA326、SA326F30
+
 - 来源：[SA326 产品页](https://www.nicerf.com/wireless-audio/wireless-audio-module-sa326-low-latency.html)、[SA326F30 产品页](https://www.nicerf.com/wireless-audio/12763.html)及两页关联的[SA326 系列规格书 V1.7](https://www.nicerf.com/pdf/sa326-high-fidelity-wireless-audio-module-v1.7.pdf)。
 
 ## 型号与供电
@@ -33,3 +37,11 @@ image: ""
 
 - 确认 SA326 / SA326F30 与 TX、RX 及 SA326S-TX 名称的对应关系，核对型号、频段、供电上限和功率表适用条件。
 - 确认应用板与裸模块的 CS 电平、音频接口、USB 供电及软件配置；收发配对、互通、音质与散热尚未实测。
+
+## 相关内容
+
+- [SA316 / SA316F30 模块资料预览（适用关系待核）](/wiki/zh/products/wireless-audio/hifi-audio/sa316-series/)
+- [无线音频故障入口](/wiki/zh/troubleshooting/by-product/wireless-audio/)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

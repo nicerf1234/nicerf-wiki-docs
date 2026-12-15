@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv6202/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV6202
+
 - 来源：[SV6202 产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-sv6202.html)及[规格书 V5.2](https://www.nicerf.com/pdf/sv6202-2w-industrial-wireless-data-transceiver-module-v5.2.pdf)。
 
 ## 接口、供电与射频参数
@@ -29,3 +33,11 @@ image: ""
 - 功率的 1 W 与 +33 dBm 描述不同；确认适用版本、测试条件和订货功率。
 - 第 4 页称默认版不支持休眠，第 13 页写默认版 CS / NC 悬空、定制休眠版不含自复位功能；确认具体版本的识别、休眠和电流。
 - 确认 TTL 的 TXD / RXD 电平、RS232 / RS485 接口、天线、散热、频段、认证和实测互通；所列频段为不同选项，不表示每台设备覆盖全部频段。
+
+## 相关内容
+
+- [SV6300 资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv6300/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

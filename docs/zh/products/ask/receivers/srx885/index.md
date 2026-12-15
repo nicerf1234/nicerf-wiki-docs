@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/ask/receivers/srx885/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SRX885
+
 - 来源：[SRX885 产品页](https://www.nicerf.com/ask-modules/ask-receiver-module-srx885.html)及[规格书](https://www.nicerf.com/pdf/srx885-ask-multi-function-decoding-receiver-module-v1.0.pdf)。SRX885 文件名标 V1.0，正文页脚标 V2.2，版本待核。
 
 ## 型号与频段范围
@@ -27,3 +31,11 @@ image: ""
 
 - SRX885 文件名标 V1.0，正文页脚为 V2.2；需确认正式文件版本、配对方式、输出模式及适用发射端。
 - 核对供电、引脚电平及与 STX885 等编码发射模块的实际兼容性。
+
+## 相关内容
+
+- [STX885 发射模块（适用关系待核）](/wiki/zh/products/ask/transmitters/stx885/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。
