@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv-mesh-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV-MESH
+
 - 来源：[官网产品页](https://www.nicerf.com/gfsk-modulation/uart-rf-modules-sv-mesh-series.html)和[SV-MESH 系列规格书 V2.1](https://www.nicerf.com/pdf/sv-mesh-series-mesh-network-modules-v2.1.pdf)。
 
 ## 型号范围与组网
@@ -37,3 +41,11 @@ image: ""
 - 第 7 页写默认串口为 9600 bps、8N1，并要求通信双方核对频段、信道、网络 ID 和无线参数；该页还写单包不超过 56 字节。这些内容需按实际固件和接口验证。
 - 第 16 页通用接线图写 12 V，但第 4 页中低功率型号允许范围最高为 6.5 V；不能将示意图电源直接用于全部型号。第 21 页 6500 的 TXD / RXD 对接文字与第 16 页交叉连接说明不同，需确认该版本实际接口和接线。
 - 第 7 页延时表中，56 字节在 57600 bps 的数值高于 38400 bps 所列值；测试条件或表格数据需核对。
+
+## 相关内容
+
+- [Mesh 组网模块](/wiki/zh/products/wireless-uart/mesh/)
+- [UART 调试](/wiki/zh/guides/development/uart-debugging/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/full-duplex-voice/sa718f33/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA718F33
+
 - 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/sa718f33-2w-full-duplex-wireless-data-audio-module.html)及[官网规格书](https://www.nicerf.com/pdf/sa718f33-2w-high-quality-long-range-full-duplex-wireless-data-audio-module-v1.1.pdf)。
 
 ## 版本疑点
@@ -51,3 +55,10 @@ image: ""
 - 解决规格书版本冲突，核对音频、供电、控制接口及实际固件。
 - 验证音频接线、配置、双向通信和适配配件；从对讲机全双工索引链接至唯一正文。
 - 确认功率表测试频率，以及 SA7x8 协议的适用型号、设备 ID 和跳数与并发数量限制。
+
+## 相关内容
+
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/full-duplex-voice/sa618-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA618F22、SA618F22-C1、SA618F30、SA618F30-C1、SA618F30-DZ
+
 - 来源：[SA618F22 官网产品页](https://www.nicerf.com/wireless-audio/160mw-full-duplex-wireless-audio-transceiver-module-sa618f22.html)和[SA618F22 规格书 V1.3](https://www.nicerf.com/pdf/sa618f22-160mw-full-duplex-wireless-audio-datasheet-v1.3.pdf)。
 - 其他版本来源：[SA618F22-C1 产品页](https://www.nicerf.com/wireless-audio/sa618f22-c1.html)及[规格书 V1.3](https://www.nicerf.com/pdf/sa618f22-c1-160mw-mesh-network-full-duplex-wireless-digital-audio-module-fcc-ce-certified-v1.3.pdf)；[SA618F30 产品页](https://www.nicerf.com/wireless-audio/1w-long-range-full-duplex-wireless-audio-datasheet-sa618f30.html)及[规格书 V1.1](https://www.nicerf.com/pdf/sa618f30-1w-long-range-full-duplex-wireless-audio-datasheet-v1.1.pdf)；[SA618F30-C1 产品页](https://www.nicerf.com/wireless-audio/sa618F30-c1.html)及[规格书 V1.2](https://www.nicerf.com/pdf/sa618f30-c1-high-quality-1w-full-duplex-audio-transmission-modulev1.2.pdf)；[SA618F30-DZ 产品页](https://www.nicerf.com/wireless-audio/transmission-sa618f30-dz-audio-module.html)及[规格书 V1.1](https://www.nicerf.com/pdf/sa618f30-dz-1w-dual-antenna-long-range-full-duplex-wireless-data-audio-module-v1.1.pdf)。
 
@@ -44,3 +48,10 @@ SA618F30-DZ 第 8 页将 10 脚列为 TXEN、11 脚列为 RXANT、13 脚列为 T
 - 频段版本、可用信道、并发数、延迟和 Mesh 中继条件需结合订货资料、固件与实测确认；此页不表示已验证与其他设备兼容。
 - 核对 SA618F22-C1 的 21 脚和 SA618F30-C1 的 9 脚随 PCB 版本变化的用途；SA618F30-C1 的发射电流、占空比及功率测试条件需确认。
 - 核对 SA618F30-DZ 的 TXEN、VCC、地脚及 RXANT 方向冲突，分别确认电源、天线和功放电路；上述型号的固件及彼此互通均未实测。
+
+## 相关内容
+
+- [SA628 系列资料预览（互通待核）](/wiki/zh/products/wireless-audio/full-duplex-voice/sa628-series/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

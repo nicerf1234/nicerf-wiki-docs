@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora6103pro/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa6103Pro
+
 - 来源：[LoRa6103Pro 产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6103pro.html)及[规格书 V4.2](https://www.nicerf.com/pdf/lora6103pro-1w-usb-lora-wireless-transceiver-data-transmission-module-v4.2.pdf)。
 
 ## 参数与接口
@@ -27,3 +31,11 @@ image: ""
 - 第 4 页供电下限为 4.5 V，第 5 页却称 4.2 V 电池适用；不能依据后者直接选择电源，需确认实物及适用范围。
 - 第 3 页按原文写 `500mW/1W（+30/+27dBm）`，功率与 dBm 的排列不对应；需确认订货版本及各频段的实际输出功率。
 - 确认 USB 供电峰值、驱动、设置按钮、频段和天线；Mesh 路由及与 LoRa6102Pro 或其他产品的兼容性尚未实测。
+
+## 相关内容
+
+- [LoRa6102Pro 资料预览（互通待核）](/wiki/zh/products/wireless-uart/lora-uart/lora6102pro/)
+- [电脑无法连接](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

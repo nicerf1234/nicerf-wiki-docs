@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/full-duplex-voice/sa628-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA628F22、SA628F22Pro、SA628F30、SA628F39
+
 - 来源：[SA628F22 官网产品页](https://www.nicerf.com/wireless-audio/wireless-audio-module-sa628f22.html)、[SA628F22Pro 官网产品页](https://www.nicerf.com/wireless-audio/sa628f22pro-noise-reduction-full-duplex-audio-module.html)和两页均关联的[规格书 V2.0](https://www.nicerf.com/pdf/sa628f22-easy-to-use-full-duplex-wireless-audio-module-v2.0.pdf)。
 - 其他版本来源：[SA628F30 产品页](https://www.nicerf.com/wireless-audio/wireless-audio-module-sa628f30.html)及[规格书 V1.3](https://www.nicerf.com/pdf/sa628f30-1w-long-range-full-duplex-wireless-audio-module-v1.3.pdf)；[SA628F39 产品页](https://www.nicerf.com/wireless-audio/sa628f39.html)及[规格书 V1.2](https://www.nicerf.com/pdf/sa628f39-8w-full-duplex-wireless-voice-data-module-v1.2.pdf)。
 
@@ -42,3 +46,12 @@ F39 规格书第 6 页写上位机修改参数时只通过 USB 供电，不应�
 - 核对 F22 与 F22Pro 降噪配置、接口、频段及固件后，再实测音频、数据、Mesh、上位机和配件兼容性。
 - 核对 F30 的供电峰值、PTT 和音频接口；核对 F39 的 25 V 参数上限与 24 V 接口标识、不同并发数的发射电流条件、散热及 USB 配置方式。
 - 四款的频段、天线、固件、组网模式与相互兼容性均未实测，不能把某一型号的电源或接线直接套用于其他型号。
+
+## 相关内容
+
+- [SA618 系列资料预览（互通待核）](/wiki/zh/products/wireless-audio/full-duplex-voice/sa618-series/)
+- [SW-UHF390 天线资料（配套待核）](/wiki/zh/accessories/antennas/catalog/#antenna-sw-uhf390)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

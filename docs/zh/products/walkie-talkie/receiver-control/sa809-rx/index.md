@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/receiver-control/sa809-rx/`。
-- 本草稿仅整理 SA809-RX；其他发射设备或配件的实际兼容性尚未验证。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA809-RX
+
+- 本页仅整理 SA809-RX；其他发射设备或配件的实际兼容性尚未验证。
 - 来源：[SA809-RX V1.2 规格书](https://www.nicerf.com/pdf/sa809-walkie-talkie-control-wireless-switch-module-v1.2.pdf)、[官网产品页](https://www.nicerf.com/walkie-talkie-module/wireless-switch-module-sa809-rx.html)。规格书第 2 页修订记录至 V1.2，第 4–7 页页脚却标为 V1.1，需确认资料版本。
 
 ## 用途与工作过程
@@ -41,3 +45,9 @@ image: ""
 - 确认规格书版本、实物接口、输出类型、允许负载、保护电路和电源限制。
 - 确认等待期、脉冲时间、密码配置、发射端兼容性及合法工作频率，并进行实测。
 - 检查官网驱动和软件文件的内容、版本、操作系统与适用硬件；不要将官网关联直接视为兼容性验收。
+
+## 相关内容
+
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

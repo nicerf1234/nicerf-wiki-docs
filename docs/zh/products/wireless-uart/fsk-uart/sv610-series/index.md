@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/fsk-uart/sv610-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SV610、SV610PRO
+
 - 来源：[SV610 产品页](https://www.nicerf.com/gfsk-modulation/rf-transmitter-and-receiver-sv610.html)及[规格书 V5.1](https://www.nicerf.com/pdf/sv610-100mw-industrial-wireless-data-transceiver-module-v5.1.pdf)；[SV610PRO 产品页](https://www.nicerf.com/uart-transceiver-module/wireless-transmission-module-sv610pro.html)及[规格书](https://www.nicerf.com/pdf/sv610pro-low-power-high-speed-mesh-wireless-data-transceiver-v1.0.pdf)。SV610PRO 文件名及修订记录为 V1.0，正文页脚为 Rev 5.0，文件版本待核。
 
 ## 型号与参数
 
-本草稿区分 SV610 和 SV610PRO（规格书正文写 SV610Pro）。两款电源范围、引脚和空中速率不同；相似名称不表示引脚或固件可以直接替换，也不表示相互兼容。
+本页区分 SV610 和 SV610PRO（规格书正文写 SV610Pro）。两款电源范围、引脚和空中速率不同；相似名称不表示引脚或固件可以直接替换，也不表示相互兼容。
 
 | 项目 | SV610 | SV610PRO |
 | --- | --- | --- |
@@ -40,3 +44,12 @@ SV610 第 5、14 页将 CS 低电平描述为休眠；SV610PRO 第 15 页的 CS 
 - SV610PRO 的 PDF 文件名含 `mesh`，但本次所查第 5–6 页描述点对点和点对多点透明传输；Mesh 路由能力及与 SV610、SV-MESH 的互通均未验证。
 - SV610PRO 第 6 页给出默认串口 9600 bps、8 数据位、1 停止位、无校验；默认值、配置指令和实际固件版本尚未实测，不能套用到 SV610。
 - 确认 SV610PRO 文件版本、CS 功能、频段、功率及电流测试条件；两款引脚、电源、天线和软件适用性均需实物核对。
+
+## 相关内容
+
+- [SV611 资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv611/)
+- [SV-MESH 组网资料预览（互通待核）](/wiki/zh/products/wireless-uart/fsk-uart/sv-mesh-series/)
+- [串口调试](/wiki/zh/guides/development/uart-debugging/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

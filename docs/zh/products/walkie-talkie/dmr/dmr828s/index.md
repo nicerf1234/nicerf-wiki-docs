@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/dmr/dmr828s/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** DMR828S
+
 - 来源：[DMR828S 产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-dmr828s.html)、[规格书 V1.2](https://www.nicerf.com/pdf/dmr828s-2w-all-in-one-walkie-talkie-module-datasheet-v1.2.pdf)及[DMR828S / DMR828 差异资料](https://www.nicerf.com/pdf/comparison-of-dmr828s-and-dmr828.pdf)。
 
 ## 模式与参数
@@ -29,3 +33,11 @@ image: ""
 - DMR828S / DMR828 差异资料第 2–3 页列出扫描、RSSI、短信及加密模式差异，并写两型号在加密下不能互通；这些是文件描述，具体固件、设置和互通尚未实测。
 - 核对规格书第 5 页 3.3–4.5 V 与第 11 页 3–5 V 的差异，以及 DMR 接收 BER、板卡图片中的型号名称和实际硬件。
 - 确认频段、供电峰值、天线、散热、音频连接、软件协议和认证；数字、模拟及短信功能均未进行硬件验收。
+
+## 相关内容
+
+- [DMR818S-5W 资料预览（互通待核）](/wiki/zh/products/walkie-talkie/dmr/dmr818s-series/)
+- [对讲机故障入口](/wiki/zh/troubleshooting/by-product/walkie-talkie/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

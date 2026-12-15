@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lorawan/gateways/lg1301-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LG1301-PF、LG1301-SE
+
 - 来源：[LG1301-PF 官网产品页](https://www.nicerf.com/lorawan-gateway/lorawan-gateway-lg1301-pf.html)、[LG1301-PF 规格书 V1.2](https://www.nicerf.com/pdf/lg1301-pf-lorawan-gateway-datasheet-v1.2.pdf)、[LG1301-SE 官网产品页](https://www.nicerf.com/lorawan-gateway/lorawan-gateway-lg1301-se.html)和 [LG1301-SE 规格书 V1.1](https://www.nicerf.com/pdf/lg1301-se-lorawan-gateway-datasheet-v1.1.pdf)。
 
 ## 适用范围与工作方式
 
-本草稿分别整理 LG1301-PF 与 LG1301-SE 两个网关资料；型号、硬件和固件未经实物验证，不能仅凭系列名称认定配置方式或节点兼容性相同。
+本页分别整理 LG1301-PF 与 LG1301-SE 两个网关资料；型号、硬件和固件未经实物验证，不能仅凭系列名称认定配置方式或节点兼容性相同。
 
 | 项目 | LG1301-PF | LG1301-SE |
 | --- | --- | --- |
@@ -41,3 +45,11 @@ image: ""
 - SE 第 4 页电压表写 5–30 V，同页脚注写 VCC 3.3 V；需确认测试位置与条件，不能把脚注电压直接当作整机供电范围。
 - 两份第 3 页写 8 信道同时通信，第 4 页接收电流条件却写 9 信道全开；需确认接收通道的统计方式与测试条件。
 - 两款的供电、天线、软件、节点与网络服务器兼容性均待工程确认；规格书中的说明不代替真实互通测试。
+
+## 相关内容
+
+- [LN610 节点资料预览（互通待核）](/wiki/zh/products/lorawan/nodes/ln610-series/)
+- [LoRaWAN 网络架构](/wiki/zh/guides/lorawan/network-architecture/)
+- [LoRaWAN 平台接入通用指南](/wiki/zh/guides/lorawan/ttn-chirpstack-integration/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

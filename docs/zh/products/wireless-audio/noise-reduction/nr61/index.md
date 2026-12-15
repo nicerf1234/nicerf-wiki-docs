@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/noise-reduction/nr61/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** NR61
+
 - 来源：[NR61 产品页](https://www.nicerf.com/wireless-audio/nr61-echo-cancellation-noise-reduction-audio-processing-module.html)及[规格书 V1.1](https://www.nicerf.com/pdf/nr61-echo-cancellation-noise-reduction-audio-processing-module-v1.1.pdf)。以下页码按 PDF 实际顺序，正文页脚编号从物理第 2 页开始。
 
 ## 功能与参数
@@ -29,3 +33,11 @@ PDF 第 6 页提供降噪、回声消除及 SA618F22 应用示意图，具体板
 
 - 确认参考音频的电平、连接和 AEC 条件，以及 NR61 与 SA618F22 各版本的实际配套。
 - 确认串口波特率、增益命令、上电生效方式、输入输出电平、延时与降噪效果；本次未连接实物。
+
+## 相关内容
+
+- [NR60 资料预览（接法不同）](/wiki/zh/products/wireless-audio/noise-reduction/nr60/)
+- [SA618F22 资料预览（配套待核）](/wiki/zh/products/wireless-audio/full-duplex-voice/sa618-series/)
+- [无线音频故障入口](/wiki/zh/troubleshooting/by-product/wireless-audio/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

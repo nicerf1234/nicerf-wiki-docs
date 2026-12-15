@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora6500-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa6500Pro、LoRa6500II
+
 - 来源：[官网产品页](https://www.nicerf.com/uart-transceiver-module/rf-modem-lora6500pro.html)和[LoRa6500Pro 规格书 V4.3](https://www.nicerf.com/pdf/lora6500pro-5w-lora-wireless-transceiver-data-transmission-module-v4.3.pdf)。
 - LoRa6500II 来源：[官网产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6500ii.html)及[规格书 V1.2](https://www.nicerf.com/pdf/lora6500ii-5w-wide-voltage-high-rate-lora-uart-module-v1.2.pdf)。
 
@@ -51,3 +55,10 @@ LoRa6500II 规格书第 3–5 页描述 TTL / RS232 / RS485 接口选项、普�
 - 第 17 页 `0A` 条目标题与内部命令和返回描述不一致；协议、固件和 CRC 配置需实测，不直接照搬该示例。
 - 组网跳数、节点 ID、天线、散热和与其他设备的兼容性均未经过工程审核或实测。
 - LoRa6500II 第 7、17 页的 CS 休眠电平相反，休眠电流描述也需确认；核对具体接口、电源峰值、频段、固件、Mesh 与 Pro 版互通。
+
+## 相关内容
+
+- [Mesh 组网模块](/wiki/zh/products/wireless-uart/mesh/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

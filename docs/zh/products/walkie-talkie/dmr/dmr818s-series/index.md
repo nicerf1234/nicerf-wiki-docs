@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/dmr/dmr818s-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** DMR818S-5W、DMR818S-U
+
 - 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/dmr818S-5w.html)和[DMR818S-5W 规格书 V1.7](https://www.nicerf.com/pdf/dmr818s-5w-digital-walkie-talkie-module-v1.7.pdf)。
 - DMR818S-U 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/dmr-walkie-talkie-module-dmr818s.html)及[DMR818S 规格书 V1.8](https://www.nicerf.com/pdf/dmr818s-2w-ce-fcc-certificated-digital-walkie-talkie-module-v1.8.pdf)。
 
@@ -42,3 +46,10 @@ DMR818S V1.8 第 10 页将 DMR818S-U 列为 400–470 MHz 版本。第 3–4 页
 - 第 6 页说明 CS 状态切换需要约 3 秒；实际时序、上电默认状态以及 PTT 接线需按硬件和固件实测。
 - 第 5 页应用图中的模块名称写为 DMR818-5W，文件标题为 DMR818S-5W；需确认该图适用于所购型号，不能仅凭封装和引脚说明认定与 DMR818S-U 完全兼容。
 - 确认 DMR818S-U 的接收 BER、默认 CS 状态、供电峰值及音频电路；核对 2 W 与认证版本 1 W 的区别和证书。U 版与 5W 版的固件、接口与互通尚未实测。
+
+## 相关内容
+
+- [DMR858M / DMR858S 资料预览](/wiki/zh/products/walkie-talkie/dmr/dmr858-series/)
+- [通信距离测试](/wiki/zh/guides/testing/wireless-range-test/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

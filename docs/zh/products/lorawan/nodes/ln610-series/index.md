@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lorawan/nodes/ln610-series/`。
-- 本草稿分别整理 LN610 与 LN610-X1；X1 的固件、引脚和入网操作不能直接套用 LN610。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LN610、LN610-X1
+
+- 本页分别整理 LN610 与 LN610-X1；X1 的固件、引脚和入网操作不能直接套用 LN610。
 - 来源：[LN610 V2.2 规格书](https://www.nicerf.com/pdf/ln610-100mw-lorawan-node-data-transmission-module-v2.2.pdf)及[官网产品页](https://www.nicerf.com/lorawan-gateway/lorawan-node-rf-module-ln610.html)。
 - LN610-X1 来源：[官网产品页](https://www.nicerf.com/lorawan-gateway/lorawan-node-rf-module-ln610-x1.html)及[硬件规格书 V1.1](https://www.nicerf.com/pdf/ln610-x1-100mw-lorawan-node-module-hardware-only-v1.1.pdf)。
 
@@ -66,3 +70,12 @@ LN610-X1 V1.1 第 3 页明确描述该版本含 MCU 但未实现固件；页面�
 - 确认 LN610-X1 的固件来源、编程、GPIO / CS 功能和 LoRaWAN 实现；该硬件版的网关、平台及入网流程未验证。
 - 确认第 4、5、9 页中 CS 休眠与唤醒描述的冲突，复核 RESET 电平、供电脚连接方式和串口电平。
 - 确认第 4 页接收灵敏度行的最小值、典型值、最大值列序，以及官网配置软件下载方式和适用版本。
+
+## 相关内容
+
+- [LN610 与 LG1301-SE 入网准备（仅 LN610，待审核）](/wiki/zh/products/lorawan/nodes/ln610-series/network-join/)
+- [LG1301 网关资料预览（互通待核）](/wiki/zh/products/lorawan/gateways/lg1301-series/)
+- [LoRaWAN 平台接入通用指南](/wiki/zh/guides/lorawan/ttn-chirpstack-integration/)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

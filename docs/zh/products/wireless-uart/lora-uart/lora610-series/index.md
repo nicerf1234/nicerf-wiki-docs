@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora610-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa610II、LoRa610Pro
+
 - 来源：[官网产品页](https://www.nicerf.com/uart-transceiver-module/llcc68-lora-module-lora610ii.html)和[LoRa610II 规格书 V1.7](https://www.nicerf.com/pdf/lora610ii-160mw-low-current-lora-uart-module-v1.7.pdf)。
 - LoRa610Pro 来源：[官网产品页](https://www.nicerf.com/uart-transceiver-module/uart-lora-module-lora610pro.html)及[规格书 V4.3](https://www.nicerf.com/pdf/lora610pro-100mw-lora-wireless-transceiver-data-transmission-module-v4.3.pdf)。
 
@@ -37,3 +41,10 @@ LoRa610Pro 第 4 页列电源 3.3–6.5 V、典型 5 V，空中速率 91–17353
 - 第 4 页休眠电流表写小于 5 μA，备注却将 15 μA 版本称为更低功耗；需确认版本和测试条件。
 - 第 7 页描述跳数为 0 与大于 0 的设备不能互通，并另述兼容旧版本的设置；实际固件、跳数、节点 ID 和兼容条件尚未实测。
 - LoRa610Pro 默认版与低功耗版的 CS 控制相反；确认版本识别、供电、天线和与 LoRa610II 的互通。
+
+## 相关内容
+
+- [Mesh 组网模块](/wiki/zh/products/wireless-uart/mesh/)
+- [UART 调试](/wiki/zh/guides/development/uart-debugging/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

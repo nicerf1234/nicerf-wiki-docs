@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/dmr/dmr858-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** DMR858M、DMR858S
+
 - 来源：[DMR858M 官网产品页](https://www.nicerf.com/walkie-talkie-module/dmr858m.html)、[DMR858M 规格书 V1.2](https://www.nicerf.com/pdf/dmr858m-5w-digital-walkie-talkie-module-v1.2.pdf)、[DMR858S 官网产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-dmr858s-1.html)和[DMR858S 规格书 V1.1](https://www.nicerf.com/pdf/dmr858s-5w-all-in-one-walkie-talkie-module-datasheet-v1.1.pdf)。
 
 ## 适用范围与差异
 
-本草稿分别摘录 DMR858M 和 DMR858S 两份规格书，不能将其中一款的供电、低功率档或连接方式直接套用到另一款。两份规格书均描述 DMR Tier II 和模拟对讲功能；具体频段、协议、固件和通信对象仍需核对与实测。
+本页分别摘录 DMR858M 和 DMR858S 两份规格书，不能将其中一款的供电、低功率档或连接方式直接套用到另一款。两份规格书均描述 DMR Tier II 和模拟对讲功能；具体频段、协议、固件和通信对象仍需核对与实测。
 
 | 项目 | DMR858M | DMR858S | 来源与条件 |
 | --- | --- | --- | --- |
@@ -27,3 +31,10 @@ image: ""
 - DMR858S 第 3 页写 −117 dBm 时 BER 小于 2%，第 6 页参数表同一接收电平列 4%；需确认指标和测试条件。
 - DMR858M 第 4 页列出数字模式下不同电压的输出功率，DMR858S 第 5 页按模式和电压分别列出发射电流；实际供电峰值、散热、天线负载及可用功率档需核实。
 - 两款的频段版本、配件、接线、协议与实物兼容性均未验证；不能因为同属 DMR858 就认定可以互换。
+
+## 相关内容
+
+- [DMR818S-5W 资料预览](/wiki/zh/products/walkie-talkie/dmr/dmr818s-series/)
+- [通信距离测试](/wiki/zh/guides/testing/wireless-range-test/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

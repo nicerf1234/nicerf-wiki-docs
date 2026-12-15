@@ -5,7 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，型号、硬件和接线尚未完成工程审核或实物验证。使用前请核对实际版本及原始资料。
+:::
+
+**当前整理的型号：** LN610
+
 - 来源：[LN610 产品页](https://www.nicerf.com/lorawan-gateway/lorawan-node-rf-module-ln610.html)、[LN610 规格书 V2.2](https://www.nicerf.com/pdf/ln610-100mw-lorawan-node-data-transmission-module-v2.2.pdf)、[LG1301-SE 产品页](https://www.nicerf.com/lorawan-gateway/lorawan-gateway-lg1301-se.html)和[LG1301-SE 规格书 V1.1](https://www.nicerf.com/pdf/lg1301-se-lorawan-gateway-datasheet-v1.1.pdf)。
 
 ## 适用范围和限制
@@ -33,3 +38,7 @@ image: ""
 - 确认 LN610 的 CS / SET 实际电平、硬件与固件版本，以及网关的供电接口及区域配置。
 - 核实配置软件和驱动的获取方式、版本、实际字段、激活方式及密钥管理；通过实物记录可复现的入网和上下行步骤。
 - 确认 LG1301-SE 与实际 LN610 版本的互通及错误提示；完成硬件、网络和用户测试后才能将本页补成正式教程。
+
+[返回产品资料](/wiki/zh/products/lorawan/nodes/ln610-series/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

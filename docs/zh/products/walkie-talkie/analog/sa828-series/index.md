@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/walkie-talkie/analog/sa828-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA828、SA828Pro
+
 - 来源：[SA828 产品页](https://www.nicerf.com/walkie-talkie-module/walkie-talkie-module-sa828.html)及[规格书 V2.7](https://www.nicerf.com/pdf/sa828-1.5w-full-featured-miniature-walkie-talkie-module-v2.7.pdf)；[SA828Pro 产品页](https://www.nicerf.com/walkie-talkie-module/sa828pro-walkie-talkie-module.html)及[规格书 V1.0](https://www.nicerf.com/pdf/sa828pro-wireless-data-and-voice-walkie-talkie-module-v1.0.pdf)。
 
 ## 型号与参数
 
-本草稿分别整理 SA828 与 SA828Pro。两份规格书第 3 页均列出 UHF 400–480 MHz、VHF 134–174 MHz 频段选项；实际订货版本、使用频率及许可要求需核对。SA828Pro 规格书还描述语音与数据模式，模式切换、协议和兼容性未实测。
+本页分别整理 SA828 与 SA828Pro。两份规格书第 3 页均列出 UHF 400–480 MHz、VHF 134–174 MHz 频段选项；实际订货版本、使用频率及许可要求需核对。SA828Pro 规格书还描述语音与数据模式，模式切换、协议和兼容性未实测。
 
 | 项目 | SA828 | SA828Pro |
 | --- | --- | --- |
@@ -32,3 +36,11 @@ SA828Pro 第 4 页功率与电压参考表包含 3.0 V 测试行，但同页电�
 - 两款第 4 页供电上限 5.5 V 与第 10 页 VCC 描述上限 5 V 不同；SA828Pro 的 3.0 V 测试行及供电范围需确认。
 - SA828Pro 第 4 页接收灵敏度测试条件将语音信噪比单位写为 `13dBm`，测试条件需核对。
 - 确认两款的频段、PTT、音频负载、数据模式、软件及互通条件；本次未完成实物接线、发射或语音测试。
+
+## 相关内容
+
+- [SA868S 资料预览（互通待核）](/wiki/zh/products/walkie-talkie/analog/sa868s/)
+- [对讲机故障入口](/wiki/zh/troubleshooting/by-product/walkie-talkie/)
+- [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

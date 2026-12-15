@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/full-duplex-voice/sa728f33/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA728F33
+
 - 来源：[官网产品页](https://www.nicerf.com/walkie-talkie-module/sa728f33-2w-full-duplex-wireless-audio-module.html)、[SA728F33 规格书 V1.0](https://www.nicerf.com/pdf/sa728f33-2w-high-fidelity-long-range-full-duplex-wireless-data-and-audio-module-v1.0.pdf)、[SA718 / SA728 上位机指南 V1.0](https://www.nicerf.com/pdf/sa718-sa728-pc-software-user-guide.pdf)和[官网关联的 SA7x8 通信协议 V1.0](https://www.nicerf.com/pdf/sa7x8-communicaton-protocol-v1.0.pdf)。
 
 ## 适用范围与选型
 
-本草稿仅摘录 SA728F33 规格书 V1.0，不能直接套用到 SA718F33 或其他型号。规格书第 3、4、9 页列出 400–460 MHz 和 840–960 MHz 两组频段，以及可定制的 150–960 MHz 范围；具体订货型号和频段需确认，不应假设单个产品覆盖所有频段。规格书描述全双工音频、数据传输、模拟音频、I2S、回声消除和 Mesh；并发数量、组网与固件条件仍需实际核对。
+本页仅摘录 SA728F33 规格书 V1.0，不能直接套用到 SA718F33 或其他型号。规格书第 3、4、9 页列出 400–460 MHz 和 840–960 MHz 两组频段，以及可定制的 150–960 MHz 范围；具体订货型号和频段需确认，不应假设单个产品覆盖所有频段。规格书描述全双工音频、数据传输、模拟音频、I2S、回声消除和 Mesh；并发数量、组网与固件条件仍需实际核对。
 
 | 项目 | 规格书摘录 | 页码与条件 |
 | --- | --- | --- |
@@ -46,3 +50,10 @@ image: ""
 - 上位机指南第 5 页一处写通信双方信道编号须相同，另一处又说明不同信道编号在配置为同一频率时可通信；需确认实际固件的频率、信道、组 ID 和其他匹配条件。指南尚未经过软件或实物验证。
 - 官网关联的 SA7x8 协议首页描述 SA718，第 3 页组网文字却写 SA618 / SA628；设备 ID 范围的文字与表格、跳数和并发数的示例与表格也不一致。需确认该协议适用的 SA728F33 硬件与固件，不据此发布配置命令。
 - 核对订货频段、功率及峰值供电、硬件接口、软件版本、组网能力和实际兼容配件后，再安排双向音频与数据通信测试。
+
+## 相关内容
+
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

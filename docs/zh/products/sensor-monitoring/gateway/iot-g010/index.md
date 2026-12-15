@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/sensor-monitoring/gateway/iot-g010/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** IOT-G010
+
 - 来源：[官网产品页](https://www.nicerf.com/sensor-monitoring/sensor-monitoring-system-iot-g010.html)、[网关规格书 V1.2](https://www.nicerf.com/pdf/iot-sensor-monitoring-system-gateway-iot-g010-v1.2.pdf)和[官网关联的 IOT 使用手册](https://www.nicerf.com/pdf/iot-user-manual.pdf)。
 
 ## 系统与适用范围
@@ -35,3 +39,10 @@ image: ""
 - 同一规格书第 4 页列 GFSK 速率最高 1000 Kbps，第 6 页写系统无线速率最高 500 Kbps；应确认系统可用范围和网关与节点的共同设置。
 - 网关规格书称上报周期参数为 `poll_interval`，节点规格书使用 `node_cycle`；是否为同一配置、实际命令和版本需核对。
 - 页面关联的软件和协议文件尚未逐个检查内容、系统或适用版本；通信、组网和升级均未经过硬件实测。
+
+## 相关内容
+
+- [IOT-N010 节点资料预览](/wiki/zh/products/sensor-monitoring/nodes/iot-n010/)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

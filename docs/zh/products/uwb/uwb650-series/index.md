@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/uwb/uwb650-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** UWB650、UWB650Pro、UWB653Pro
+
 - 来源：UWB650 的[官网产品页](https://www.nicerf.com/uwb/uwb650-module.html)及[规格书 V2.2](https://www.nicerf.com/pdf/uwb650-serial-ranging-communication-and-positioning-module-v2.2.pdf)；UWB650Pro 的[官网产品页](https://www.nicerf.com/uwb/uwb650pro-uwb-module.html)及[规格书 V1.2](https://www.nicerf.com/pdf/uwb650pro-serial-ranging-communication-and-positioning-module-v1.2.pdf)；UWB653Pro 的[官网产品页](https://www.nicerf.com/uwb/uwb653pro-usb-interface-ranging-positioning-module.html)及[规格书 V1.0](https://www.nicerf.com/pdf/uwb653pro-usb-interface-ranging-positioning-module-v1.0.pdf)。三个官网页面均关联[UWB650 上位机手册](https://www.nicerf.com/pdf/uwb650-pc-software-user-manual.pdf)。
 
 ## 范围与功能
 
-本草稿分别摘录 UWB650、UWB650Pro 和 UWB653Pro 资料。三份规格书第 3 页描述数据通信、双向测距及定位功能；实际固件、组网、测距精度、软件和设备之间的兼容性尚未实测，不将宣传距离或精度作为使用保证。
+本页分别摘录 UWB650、UWB650Pro 和 UWB653Pro 资料。三份规格书第 3 页描述数据通信、双向测距及定位功能；实际固件、组网、测距精度、软件和设备之间的兼容性尚未实测，不将宣传距离或精度作为使用保证。
 
 三份规格书第 3–4 页列出 CH5 中心频率 6489.6 MHz、空中速率 850 kbps 和 6.8 Mbps，以及 5 V 条件下最高 27 dBm 发射功率。具体设置、功率条件及当地使用要求需核对；不据此推断适用其他信道或地区。
 
@@ -39,3 +43,11 @@ UWB650 与 UWB650Pro 的规格书第 5 页都描述 CS 低电平进入休眠，�
 - UWB650Pro 第 5 页引脚表使用 TX_BUSY / RX_BUSY，第 6 页功能文字却使用 TXOK / RXOK；需确认指示信号名称和适用模式。
 - UWB650 第 4 页将连续发射电流 300 mA 放在典型值列，页下注释又称该参数是该模式的最大测量值；需确认测试条件及供电余量。三款的休眠条件、电流、频段许可和射频连接均需实测。
 - 按具体型号确认上位机和驱动版本、地址与模式、连接、天线、参数配置及测距/定位操作；目前没有经过实物验证的快速上手或兼容配件结论。
+
+## 相关内容
+
+- [UWB3000 系列资料预览](/wiki/zh/products/uwb/uwb3000-series/)
+- [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
+- [通信距离测试](/wiki/zh/guides/testing/wireless-range-test/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

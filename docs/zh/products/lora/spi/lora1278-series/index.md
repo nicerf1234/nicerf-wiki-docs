@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/lora1278-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa1278、LoRa1278-C1、LoRa1278F30
+
 - 来源：[LoRa1278 产品页](https://www.nicerf.com/lora-module/sx1278-wireless-module-lora1278.html)及[LoRa127X 规格书 V3.1](https://www.nicerf.com/pdf/lora127x-100mw-lora-wireless-transceiver-module-v3.1.pdf)；[LoRa1278-C1 产品页](https://www.nicerf.com/lora-module/sx1278-lora-module-lora1278-c1.html)及[LoRa127X-C1 规格书 V3.2](https://www.nicerf.com/pdf/lora127x-c1-100mw-lora-wireless-transceiver-module-v3.2.pdf)；[LoRa1278F30 产品页](https://www.nicerf.com/lora-module/sx1278-wireless-module-lora1278f30.html)及[F30 规格书 V3.2](https://www.nicerf.com/pdf/lora1278f30-1w-wireless-tranceiver-module-v3.2.pdf)。
 
 ## 适用型号与版本
 
-本草稿分别整理 LoRa1278、LoRa1278-C1 和 LoRa1278F30。三份规格书描述 SX1278 与 SPI 接口；实际供电、频段、硬件版本、软件和互通条件仍需工程审核。
+本页分别整理 LoRa1278、LoRa1278-C1 和 LoRa1278F30。三份规格书描述 SX1278 与 SPI 接口；实际供电、频段、硬件版本、软件和互通条件仍需工程审核。
 
 普通版规格书第 3、5 页区分 PCB V1.1 与 V2.0：前者使用模块 TXEN / RXEN 引脚控制天线开关，后者由芯片内部控制并有 ESD 保护。第 6 页引脚图标为 V2.0，不能在未确认版本时直接套用于 V1.1。
 
@@ -45,3 +49,11 @@ F30 第 6 页表格将 3、4 脚列为 DIO5、DIO3，第 5 页应用图却标为
 - F30 第 4 页在 LoRa、BW 125 kHz、SF12、CR 4/5 条件下列 −139 dBm，第 5 页速率与灵敏度表在 125 kHz、SF12 行列 −136 dBm；需确认测试条件和适用值。
 - 确认 F30 的 433 MHz 频段范围、3 / 4 脚和 15 脚接法，实测供电峰值、输出功率及配置。
 - 官网或规格书中的认证描述需逐型号核验证书、地区、版本与有效性；不同系列之间的互通和配件关系尚未实测。
+
+## 相关内容
+
+- [LoRa1276 系列资料预览](/wiki/zh/products/lora/spi/lora1276-series/)
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

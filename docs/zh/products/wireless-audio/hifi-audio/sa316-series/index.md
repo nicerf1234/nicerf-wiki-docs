@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-audio/hifi-audio/sa316-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** SA316、SA316F30
+
 - 来源：[SA316 产品页](https://www.nicerf.com/wireless-audio/wireless-audio-module-sa316.html)、[SA316F30 产品页](https://www.nicerf.com/wireless-audio/sa316f30.html)及两页关联的[SA316 系列规格书 V1.9](https://www.nicerf.com/pdf/sa316s-high-fidelity-wireless-audio-module-v1.9.pdf)。
 
 ## 型号与供电
@@ -28,3 +32,11 @@ image: ""
 - 确认 SA316、SA316F30 与规格书中 SA316S-TX、SA316F30-TX、SA316-RX 的具体对应关系和收发配套；无线互通未实测。
 - 确认供电、频段、音频输入、引脚和 CS 逻辑；SA316S-TX 第 10 页、SA316F30 第 11 页分别写 CS 低电平工作、高电平休眠，不能套用到应用板。
 - 确认 F30 连续发射时的散热及中断逻辑、PCM / I2S 配置、软件与认证；本次未进行硬件或音频测试。
+
+## 相关内容
+
+- [SA326 / SA326F30 应用板资料预览（适用关系待核）](/wiki/zh/products/wireless-audio/hifi-audio/sa326-series/)
+- [无线音频故障入口](/wiki/zh/troubleshooting/by-product/wireless-audio/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

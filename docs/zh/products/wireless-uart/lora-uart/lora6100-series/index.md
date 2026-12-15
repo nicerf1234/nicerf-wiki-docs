@@ -5,9 +5,13 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/wireless-uart/lora-uart/lora6100-series/`。
-- 本草稿仅适用于 LoRa6100Pro，不代表同系列所有型号支持相同接口或组网功能。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** LoRa6100Pro
+
+- 本页仅适用于 LoRa6100Pro，不代表同系列所有型号支持相同接口或组网功能。
 - 来源：[LoRa6100Pro V4.2 规格书](https://www.nicerf.com/pdf/lora6100pro-1w-lora-wireless-transceiver-data-transmission-module-v4.2.pdf)及[官网产品页](https://www.nicerf.com/uart-transceiver-module/lora-module-lora6100pro.html)。
 
 ## 概述与参数
@@ -44,3 +48,19 @@ image: ""
 - 第 4 页对低休眠电流定制版本分别出现 15 μA 和 `<5 μA` 的说法，需工程师澄清适用版本。
 - 核对系列其他型号、实际组网和命令，完成接线与首次通信实测。
 - 确认第 18 页所列默认版与低功耗版相反的 CS 逻辑、实际硬件识别方式及休眠电流指标；核对 TTL、RS-232、RS-485 各版本的引脚和电平。
+
+## 其他相关型号
+
+以下型号尚未完成差异和资料审核，本页的具体参数及接线说明不自动适用于这些型号。
+
+- [LoRa6100DZ 官网产品页](https://www.nicerf.com/uart-transceiver-module/lora-modem-lora6100dz.html)
+- [LoRa6100II-1W 官网产品页](https://www.nicerf.com/uart-transceiver-module/12888.html)
+- [LoRa6100II-2W 官网产品页](https://www.nicerf.com/uart-transceiver-module/llcc68-lora-module-lora6100ii.html)
+- [LoRa6100Pro-mini 官网产品页](https://www.nicerf.com/uart-transceiver-module/lora6100pro-mini.html)
+
+## 相关内容
+
+- [UART 调试](/wiki/zh/guides/development/uart-debugging/)
+- [丢包与通信不稳定](/wiki/zh/troubleshooting/by-symptom/packet-loss/)
+
+资料整理日期：2026-12-03；适用版本及内容仍待工程确认。

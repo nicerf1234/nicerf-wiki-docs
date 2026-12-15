@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/lora/spi/cc68-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** CC68-C1、CC68-C1-868/915、LoRa-CC68、LoRa-CC68-868、LoRa-CC68-868-T、LoRa-CC68-915、LoRa-CC68-915-T、LoRa-CC68-X1
+
 - 来源：以下八个官网产品页均关联同一份 [LoRaCC68 系列规格书 V3.1](https://www.nicerf.com/pdf/loracc68-series-160mw-low-power-consumption-wireless-transceiver-module-v3.1.pdf)。
 
 ## 型号范围
@@ -55,3 +59,11 @@ image: ""
 - 逐条确认八个目录型号与 V3.1 规格书订货型号、晶振、频段、屏蔽结构及引脚的对应关系，特别是 `-T` 与 `-TCXO`、C1-470 与 490 MHz 的标示。
 - 官网标题和规格书提及的 CE / FCC 适用型号、地区、频段、证书版本及有效性均尚未核验，不能直接认定整个系列已获认证。
 - 核对实际发射功率、供电及射频匹配、SPI 驱动、TCXO 控制、固件和地区使用限制；通信、开发板与天线兼容性尚未实测。
+
+## 相关内容
+
+- [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

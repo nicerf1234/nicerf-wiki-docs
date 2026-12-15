@@ -5,13 +5,17 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/ask/transmitters/stx882-series/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** STX882、STX882PRO
+
 - 来源：[STX882 产品页](https://www.nicerf.com/ask-modules/433mhz-ask-transmitter-module-stx882.html)及[规格书 V2.1](https://www.nicerf.com/pdf/stx882-100mw-high-power-ask-transmitter-module-v2.1.pdf)；[STX882PRO 产品页](https://www.nicerf.com/ask-modules/ask-transmitter-module-stx882pro.html)及[规格书 V1.1](https://www.nicerf.com/pdf/stx882pro-100mw-ultra-thin-ask-transmitter-module-v1.1.pdf)。
 
 ## 型号与参数
 
-本草稿整理 STX882 与 STX882PRO。频段、供电与接收端兼容性需按具体订货版本核对，不能认为同系列模块的外形或版本可以直接互换。
+本页整理 STX882 与 STX882PRO。频段、供电与接收端兼容性需按具体订货版本核对，不能认为同系列模块的外形或版本可以直接互换。
 
 | 项目 | STX882 | STX882PRO |
 | --- | --- | --- |
@@ -30,3 +34,11 @@ STX882 与 STX882PRO 各自规格书第 4 页均列 1 ANT、2 DATA、3 VCC、4 G
 
 - STX882 / STX882PRO 的发射功率随供电电压变化，不能将 5 V 测试值套用至其他电压；电源峰值、输入电平、天线及发射设置均未实测。
 - 官网与规格书中的认证及配套描述需逐型号核对；与各接收器的频点、协议及实际互通尚未验证。
+
+## 相关内容
+
+- [超外差接收模块（适用关系待核）](/wiki/zh/products/ask/receivers/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。

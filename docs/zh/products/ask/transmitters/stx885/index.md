@@ -5,8 +5,12 @@ seoTitle: ""
 image: ""
 ---
 
-- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
-- 计划路径：`products/ask/transmitters/stx885/`。
+:::caution[待工程审核的本地预览]
+本页依据公开规格书整理，尚未完成型号、硬件、固件和实际操作的工程审核。使用前请核对对应版本及原始资料；页面不代表产品已通过实测或正式发布。
+:::
+
+**当前整理的型号：** STX885
+
 - 来源：[STX885 产品页](https://www.nicerf.com/ask-modules/ask-transmitter-module-stx885.html)及[规格书 V1.1](https://www.nicerf.com/pdf/stx885-ask-with-coded-transmitter-module-v1.1.pdf)。
 
 ## 型号与参数
@@ -28,3 +32,11 @@ STX885 规格书描述 EV1527 编码功能；SRX885 规格书也提到部分编�
 
 - STX885 第 3 页概述提及 315 / 433 MHz，功能栏及第 4 页参数只列 433 MHz；需确认 315 MHz 版本及其参数。
 - 电源峰值、输入电平、编码格式、天线及与接收端的实际互通均需工程核对。
+
+## 相关内容
+
+- [SRX885 接收模块（适用关系待核）](/wiki/zh/products/ask/receivers/srx885/)
+- [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)
+- [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
+
+资料整理日期：2026-12-04；适用版本及内容仍待工程确认。
