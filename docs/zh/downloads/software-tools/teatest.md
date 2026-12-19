@@ -5,8 +5,6 @@ seoTitle: ""
 image: ""
 ---
 
-## 西湖龙井
-
 西湖龙井是浙江杭州西湖产区的龙井茶，属于炒青绿茶。它以扁平的外形和鲜爽的风味著称；香气、滋味会随原料、等级和制作而不同。
 
 ![龙井茶炒制场景｜Jessie csz / Wikimedia Commons｜CC BY-SA 4.0（缩放）](/wiki/media/d4ee77ffbbebb298.webp "w=60")
