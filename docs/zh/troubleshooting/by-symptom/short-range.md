@@ -10,6 +10,6 @@ title: 通信距离不足
 2. 确认天线工作频段、阻抗、连接器和功率条件适用；断电检查松动的连接器及受损馈线。不要根据接口能连接就认定天线匹配。
 3. 检查建筑、地形、金属遮挡与其他无线设备。先按相同配置在较近距离测试，再逐步改变距离或安装位置，记录成功接收比例。
 4. 如果近距离也不稳定，先按[无法通信](/wiki/zh/troubleshooting/by-symptom/no-communication/)和[丢包排查](/wiki/zh/troubleshooting/by-symptom/packet-loss/)检查；若只在发送时重启，检查供电。
-5. 调整一个变量后重复同样的测试，避免同时修改天线、功率和参数而无法判断原因。完整记录见[通信距离测试](/wiki/zh/guides/testing/wireless-range-test/)。
+5. 调整一个变量后重复同样的测试，避免同时修改天线、功率和参数而无法判断原因。完整记录见[通信距离测试](/wiki/zh/technical-guides/testing/wireless-range-test/)。
 
 任何频率及发射功率设置均应符合当地规定和产品限制。仍不能达到目标时，请提供测试记录、现场环境和双方规格给技术支持。
