@@ -5,7 +5,11 @@ seoTitle: ""
 image: ""
 ---
 
-![WPS图片(2)](/wiki/media/7e467ef8abff6b0f.webp)![WPS图片(2)](/wiki/media/7e467ef8abff6b0f.webp)
+:::gallery[3]
+![sdsadsad](/wiki/media/57f523873aa6525f.webp)
+![eqweqw](/wiki/media/7e467ef8abff6b0f.webp)
+![ewqewqe](/wiki/media/d96c1ea4e2267524.webp)
+:::
 
 在此编写中文正文内容。我是中文，我看看效果。
 
