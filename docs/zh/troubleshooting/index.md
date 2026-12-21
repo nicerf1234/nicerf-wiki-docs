@@ -12,4 +12,4 @@ title: 故障排查
 - [通信距离不足](/wiki/zh/troubleshooting/by-symptom/short-range/)
 - [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/)
 
-型号专属故障文章尚在整理。可先查找[官网产品资料](/wiki/zh/products/)并准备型号、接线、配置、日志和测试条件，以便向技术支持反馈。
+型号专属故障文章尚在整理。可先查找[官网产品资料](/wiki/zh/product-documentation/)并准备型号、接线、配置、日志和测试条件，以便向技术支持反馈。

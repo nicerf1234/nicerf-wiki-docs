@@ -12,4 +12,4 @@ title: 丢包与通信不稳定
 4. 在合适的近距离、开阔环境重复测试；若近距离稳定而原环境丢包，检查遮挡、天线安装、馈线和现场干扰。
 5. 记录时间、位置、天线、安装方式、供电、无线配置、发送接收计数和日志。调整后使用相同条件复测；仍未解决时将记录连同完整型号和版本交给技术支持。
 
-参考：[丢包率测试](/wiki/zh/guides/testing/packet-loss-test/) · [通信距离测试](/wiki/zh/guides/testing/wireless-range-test/) · [天线匹配](/wiki/zh/accessories/antennas/selection-guide/match-antenna-to-module/)。
+参考：[丢包率测试](/wiki/zh/technical-guides/testing/packet-loss-test/) · [通信距离测试](/wiki/zh/technical-guides/testing/wireless-range-test/) · [天线匹配](/wiki/zh/antennas-accessories/antennas/selection-guide/match-antenna-to-module/)。
