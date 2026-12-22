@@ -17,12 +17,12 @@ image: ""
 
 SPI、UART 与无线 SoC 反映的是硬件架构与集成方式，本身不决定无线调制方式、频段或组网能力。
 
-:::specs
+:::specs[ceshi]
 - adada: sadadas
 - sadad: asdasdf
 - weqew: wewqewqew
 - wqewq: wqewqeqweq
-- [full] qewqewqewqeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeyt: ewqewqewq
+- [full] qewqewqewqdsadsaZC: ewqewqewqadaqeadnawnlweqnnalsnladlwnnnncalnlsalndlwneleqnwi2p1jpjwqepqwjeqmasdmacpnnaf
 :::
 
 1. 明确系统是否已有主控 MCU、可用接口类型以及允许的软件开发与维护成本。
