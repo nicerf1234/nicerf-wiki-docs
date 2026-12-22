@@ -13,10 +13,11 @@ image: ""
 
 在此编写中文正文内容。我是中文，我看看效果。
 
-| asdsadsadsadsad | sadsadsadsada | sadasdsadsadsa | weeqewqe | weqwewqewq | wqeqweqwe |
-| --- | --- | --- | --- | --- | --- |
-| sadsa | sadsadsa | sadsad | eqwewqe | ewqeqweqw | wqewqewqewqewqewq |
-| asdsad | asdasd | asdsada | wewqewq | ewqewqe | wqewqeqwewqeqweqwewqe |
+| 工作频率 | **433 / 868 / 915 MHz** | 发射功率 | **22 dBm** |
+| --- | --- | --- | --- |
+| 接收灵敏度 | **−148 dBm** | 工作电压 | **1.8–3.7 V** |
+| 通信接口 | **SPI** | 工作温度 | **−40 ~ +85 °C** |
+| 天线阻抗 | **50 Ω** | 模块尺寸 | **16 × 16 mm** |
 
 ::::quickview[白茶速览]
 :::item[简史]
