@@ -78,3 +78,9 @@ image: ""
 在此编写该选项卡下的内容…
 :::
 ::::
+
+::::references
+:::ref[ref-ab06be]
+[adadsad](http://a)
+:::
+::::
