@@ -17,12 +17,12 @@ image: ""
 
 SPI、UART 与无线 SoC 反映的是硬件架构与集成方式，本身不决定无线调制方式、频段或组网能力。
 
-:::specs[主要技术参数]
-- :muted[发射功率]：22 dBm
-- :muted[工作频率]：433 / 868 / 915 MHz
-- dasd: dasdasd
-- 调制方式：LoRa
-- 接收灵敏度：\-148 dBm
+:::specs
+- adada: sadadas
+- sadad: asdasdf
+- weqew: wewqewqew
+- wqewq: wqewqeqweq
+- qewqewqewqeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee: ewqewqewq
 :::
 
 1. 明确系统是否已有主控 MCU、可用接口类型以及允许的软件开发与维护成本。
