@@ -11,13 +11,23 @@ image: ""
 ![ewqewqe](/wiki/media/d96c1ea4e2267524.webp)
 :::
 
+:::note[提示]
 在此编写中文正文内容。我是中文，我看看效果。
+:::
 
-| 工作频率 | **433 / 868 / 915 MHz** | 发射功率 | **22 dBm** |
-| --- | --- | --- | --- |
-| 接收灵敏度 | **−148 dBm** | 工作电压 | **1.8–3.7 V** |
-| 通信接口 | **SPI** | 工作温度 | **−40 ~ +85 °C** |
-| 天线阻抗 | **50 Ω** | 模块尺寸 | **16 × 16 mm** |
+:::specs
+- dada: dadasdsa
+- dsad: dasdas
+- dasd: dsadasda
+- eqwe: eqwewqeq
+- ewqeq: eqwewqeqwe
+- ewqe: eqweqweqweqwewqewqewqewqewqewqewqeqewqewqewqe
+:::
+
+| test1 | test1 | test1 |
+| --- | --- | --- |
+| aaaa | aaaa | aaaa |
+| aaaa | aaaa | aaaa |
 
 ::downloads[dl-195cd2]
 
