@@ -89,6 +89,6 @@ image: ""
 
 ::::references
 :::ref[ref-ab06be]
-[adadsad](http://a)
+[adadsad](https://www.nicerf.com/ada/)
 :::
 ::::
