@@ -112,8 +112,8 @@ image: ""
 
 | 型号字段 | 官网产品名称与详情 |
 | --- | --- |
-| LoRa2021<br>[资料预览（待审核）](/wiki/zh/product-documentation/lora/spi/lora2021-series/) | [LoRa2021: 160mW Multi-Band Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021.html>) |
-| LoRa2021F33-2G4<br>[资料预览（待审核）](/wiki/zh/product-documentation/lora/spi/lora2021-series/) | [LoRa2021F33-2G4: 2W High-Power, High-Speed Multi-Band LR2021 Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021f33-2g4.html>) |
+| LoRa2021<br>[型号资料](/wiki/zh/product-documentation/lora/spi/lora2021-series/#lora2021) | [LoRa2021: 160mW Multi-Band Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021.html>) |
+| LoRa2021F33-2G4<br>[型号资料](/wiki/zh/product-documentation/lora/spi/lora2021-series/#lora2021f33-2g4) | [LoRa2021F33-2G4: 2W High-Power, High-Speed Multi-Band LR2021 Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021f33-2g4.html>) |
 
 ### MiniF27
 

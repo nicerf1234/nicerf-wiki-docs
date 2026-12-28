@@ -7,6 +7,22 @@ description: 按型号查找官网公开文件。
 
 可先查看[已识别的代表型号规格书](/wiki/zh/downloads/datasheets/)、[少量软件与工具预览](/wiki/zh/downloads/software-tools/)和[少量驱动预览](/wiki/zh/downloads/drivers/)。预览文件的系统、版本和型号适用性仍待工程审核；固件与 SDK 暂无经过核实的统一索引。
 
+## LoRa SPI 模块
+
+### LoRa2021
+
+- [规格书 V1.3](https://www.nicerf.com/pdf/lora2021-ce-fcc-certified-dual-band-lora-wireless-communication-module-v1.3.pdf)
+- [封装文件 ZIP](https://www.nicerf.com/upload/20260113/636989721590ffde0244b27497565987.zip)
+- LoRa2021 Demo Code V1.3 和 868 / 915 MHz 对应认证文件见[官网产品页的下载区](https://www.nicerf.com/lora-module/lora2021.html)。
+
+### LoRa2021F33-2G4
+
+- [规格书 V1.3](https://www.nicerf.com/pdf/lora2021f33-2g4-2w-high-power-high-speed-multi-band-lr2021-wireless-communication-module-v1.3.pdf)
+- [封装文件 ZIP](https://www.nicerf.com/upload/20260615/39d79385f95830a548820f001a5b7406.zip)
+- LoRa2021F33-2G4 Demo Code V1.1 见[官网产品页的下载区](https://www.nicerf.com/lora-module/lora2021f33-2g4.html)。
+
+## 其他型号的官网公开 PDF
+
 | 型号字段及官网产品 | 官网公开 PDF |
 | --- | --- |
 | **SV-MESH**<br>[Mesh Network Uart RF Modules SV-MESH Series](<https://www.nicerf.com/gfsk-modulation/uart-rf-modules-sv-mesh-series.html>) | [sv-mesh-series-mesh-network-modules-v2.1.pdf](<https://www.nicerf.com/pdf/sv-mesh-series-mesh-network-modules-v2.1.pdf>) |
@@ -140,8 +156,6 @@ description: 按型号查找官网公开文件。
 | **LoRa128X-C1**<br>[LoRa128X-C1 : 2.4GHz Long-Range LoRa Wireless Transceiver Module For Extended Connectivity](<https://www.nicerf.com/lora-module/lora-wireless-transceiver-module.html>) | [lora128x-c1-2.4ghz-long-distance-lora-wireless-transceiver-module-v1.0.pdf](<https://www.nicerf.com/pdf/lora128x-c1-2.4ghz-long-distance-lora-wireless-transceiver-module-v1.0.pdf>) |
 | **LoRa128X-T**<br>[LoRa128X-T : SX1280/SX1281 2.4GHz FCC ID & CE-RED Certified TCXO Ranging Module](<https://www.nicerf.com/lora-module/2-4-ghz-transmitter-and-receiver-lora1281-tcxo.html>) | [g-nicerf-wireless-module-ce-rohs-certificate-cci260100386encer.pdf](<https://www.nicerf.com/pdf/g-nicerf-wireless-module-ce-rohs-certificate-cci260100386encer.pdf>)<br>[lora1280-81-2.4ghz-range-measurement-wirelessly-long-distance-module-v2.1.pdf](<https://www.nicerf.com/pdf/lora1280-81-2.4ghz-range-measurement-wirelessly-long-distance-module-v2.1.pdf>)<br>[lora128x-series-2.4ghz-range-measurement-wirelessly-long-distance-module-v2.2.pdf](<https://www.nicerf.com/pdf/lora128x-series-2.4ghz-range-measurement-wirelessly-long-distance-module-v2.2.pdf>) |
 | **LoRa2012**<br>[LoRa2012 Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2012-wireless-communication-module.html>) | [lora2012-lora-wireless-communication-module-v1.0.pdf](<https://www.nicerf.com/pdf/lora2012-lora-wireless-communication-module-v1.0.pdf>) |
-| **LoRa2021**<br>[LoRa2021: 160mW Multi-Band Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021.html>) | [lora2021-ce-fcc-certified-dual-band-lora-wireless-communication-module-v1.3.pdf](<https://www.nicerf.com/pdf/lora2021-ce-fcc-certified-dual-band-lora-wireless-communication-module-v1.3.pdf>) |
-| **LoRa2021F33-2G4**<br>[LoRa2021F33-2G4: 2W High-Power, High-Speed Multi-Band LR2021 Wireless Communication Module](<https://www.nicerf.com/lora-module/lora2021f33-2g4.html>) | [lora2021f33-2g4-2w-high-power-high-speed-multi-band-lr2021-wireless-communication-module-v1.3.pdf](<https://www.nicerf.com/pdf/lora2021f33-2g4-2w-high-power-high-speed-multi-band-lr2021-wireless-communication-module-v1.3.pdf>) |
 | **MiniF27**<br>[MiniF27：800mw LoRa Wireless transceiver module](<https://www.nicerf.com/lora-module/minif27.html>) | [g-nicerf-wireless-module-ce-rohs-certificate-cci260100386encer.pdf](<https://www.nicerf.com/pdf/g-nicerf-wireless-module-ce-rohs-certificate-cci260100386encer.pdf>)<br>[minif27-800mw-lora-wireless-transceiver-module-v1.2.pdf](<https://www.nicerf.com/pdf/minif27-800mw-lora-wireless-transceiver-module-v1.2.pdf>) |
 | **LoRa600Pro**<br>[LoRa600Pro : 100mW LoRa RF Module With Antenna And ESD Protection](<https://www.nicerf.com/lora-modulation/lora-uart-rf-module-lora600pro.html>) | [lora600pro100mw-lora-wireless-transceiver-data-transmission-module-v4.2.pdf](<https://www.nicerf.com/pdf/lora600pro100mw-lora-wireless-transceiver-data-transmission-module-v4.2.pdf>) |
 | **待确认（原字段：SX_TEST）**<br>[Star Network Uart LoRa Module LoRaStar Series](<https://www.nicerf.com/lora-modulation/uart-lora-module-lorastar-series.html>) | [lorastar-series-star-network-serial-wireless-transmission-module-v1.4.pdf](<https://www.nicerf.com/pdf/lorastar-series-star-network-serial-wireless-transmission-module-v1.4.pdf>) |
